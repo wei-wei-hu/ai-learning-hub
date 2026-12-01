@@ -4,7 +4,7 @@
 
 > Package know-how so any agent can reuse it.
 
-**Tracks:** AI at Work, Management, Engineering · **Sources:** official OpenAI and Anthropic material, verified November 2026
+**Tracks:** AI at Work, Management, Engineering · **Sources:** official OpenAI and Anthropic material, verified December 2026
 
 ## In this lesson
 

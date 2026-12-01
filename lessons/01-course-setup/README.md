@@ -4,7 +4,7 @@
 
 > How the course works, the five tracks, and the free accounts you need.
 
-**Tracks:** AI at Work, Management, AI Leadership, Engineering, Safety & Governance · **Sources:** official OpenAI and Anthropic material, verified November 2026
+**Tracks:** AI at Work, Management, AI Leadership, Engineering, Safety & Governance · **Sources:** official OpenAI and Anthropic material, verified December 2026
 
 ## In this lesson
 

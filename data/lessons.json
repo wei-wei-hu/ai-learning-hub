@@ -1,7 +1,7 @@
 {
  "repo": "https://github.com/wei-wei-hu/ai-learning-hub",
  "site": "https://wei-wei-hu.github.io/ai-learning-hub/pathway/",
- "verified": "November 2026",
+ "verified": "December 2026",
  "tracks": {
   "W": "AI at Work",
   "M": "Management",
@@ -1171,6 +1171,13 @@
      "Article",
      "Intermediate",
      "Sandboxing for safer autonomy"
+    ],
+    [
+     "How we contain Claude across products",
+     "https://www.anthropic.com/research/how-we-contain-claude",
+     "Article",
+     "Advanced",
+     "Sandboxes and egress limits in Claude's products"
     ]
    ],
    "try": [
