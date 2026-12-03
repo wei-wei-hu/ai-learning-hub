@@ -1,84 +1,6 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-03",
  "talks": [
-  {
-   "date": "2026-11-29",
-   "sort": "1",
-   "start": "12:00 PM",
-   "end": "6:00 PM",
-   "format": "livestream",
-   "host": "AWS",
-   "tags": [
-    "Free stream"
-   ],
-   "title": "Road to re:Invent: Live Hackathon",
-   "short": "Road to re:Invent",
-   "url": "https://aws.amazon.com/events/reinvent/livestream/",
-   "desc": "A live hackathon tournament the day before re:Invent opens, with Jeff Barr and Swami Sivasubramanian."
-  },
-  {
-   "date": "2026-11-30",
-   "sort": "1",
-   "start": "8:00 AM",
-   "format": "livestream",
-   "host": "Anthropic",
-   "tags": [
-    "Free stream"
-   ],
-   "title": "Anthropic at AWS re:Invent 2026",
-   "short": "Anthropic at re:Invent",
-   "url": "https://www.anthropic.com/events/anthropic-at-aws-re-invent-2026",
-   "desc": "Anthropic's sessions and demos from re:Invent in Las Vegas, with a livestream on the event page."
-  },
-  {
-   "date": "2026-11-30",
-   "sort": "2",
-   "start": "7:30 PM",
-   "end": "8:45 PM",
-   "format": "livestream",
-   "host": "AWS",
-   "tags": [
-    "Free stream"
-   ],
-   "title": "re:Invent Developer Keynote",
-   "short": "re:Invent Developer Keynote",
-   "url": "https://aws.amazon.com/events/reinvent/livestream/",
-   "desc": "AWS engineers including Marc Brooker and Clare Liguori on how builders are working with AI agents."
-  },
-  {
-   "date": "2026-12-01",
-   "sort": "1",
-   "start": "8:30 AM",
-   "end": "10:45 AM",
-   "format": "livestream",
-   "host": "AWS",
-   "top": true,
-   "tags": [
-    "Free stream"
-   ],
-   "title": "re:Invent CEO Keynote with Matt Garman",
-   "short": "re:Invent CEO Keynote",
-   "url": "https://aws.amazon.com/events/reinvent/livestream/",
-   "desc": "Amazon's biggest AI announcements of the year, with guests Sam Altman of OpenAI, Tony Xu of DoorDash and Allianz's Barbara Karuth-Zelle.",
-   "why": "The year's main AWS AI launches in one sitting, with the heads of AWS and OpenAI on the same stage. Watch it if you make AI platform or budget decisions."
-  },
-  {
-   "date": "2026-12-02",
-   "sort": "1",
-   "start": "8:30 AM",
-   "end": "10:00 AM",
-   "format": "livestream",
-   "host": "AWS",
-   "top": true,
-   "tags": [
-    "Free stream"
-   ],
-   "title": "re:Invent Data and AI Keynote with Swami Sivasubramanian",
-   "short": "re:Invent Data and AI Keynote",
-   "url": "https://aws.amazon.com/events/reinvent/livestream/",
-   "desc": "How AWS sees data and AI agents coming together, with stories from Delta Air Lines and Cox Automotive. Useful for leaders planning next year.",
-   "why": "Getting company data ready is often the hardest part of an AI project. Here two large companies show how they connected theirs to AI agents. Watch it if you lead a data, analytics or AI team."
-  },
   {
    "date": "2026-12-03",
    "sort": "0",
@@ -108,6 +30,21 @@
    "short": "re:Invent Tech Innovations",
    "url": "https://aws.amazon.com/events/reinvent/livestream/",
    "desc": "Matt Wood and AWS leaders on new chips, security and the technology behind AI at scale."
+  },
+  {
+   "date": "2026-12-03",
+   "start": "10:00 AM",
+   "end": "11:00 AM",
+   "format": "livestream",
+   "host": "OpenAI Academy",
+   "tags": [
+    "Builders"
+   ],
+   "title": "Codex bootcamp 101: Agentic coding",
+   "short": "Codex bootcamp 101",
+   "url": "https://academy.openai.com/public/clubs/builders-etkn1/events/codex-bootcamp-101-agentic-coding-v0jlg6j694",
+   "desc": "The first of three Codex sessions for builders. It covers the basics of handing coding tasks to an agent.",
+   "sort": "2"
   },
   {
    "date": "2026-12-03",
@@ -141,7 +78,7 @@
   },
   {
    "date": "2026-12-09",
-   "sort": "1",
+   "sort": "0",
    "start": "10:00 AM",
    "end": "11:00 AM",
    "format": "webinar",
@@ -152,11 +89,13 @@
    "title": "How Anthropic secures its agents",
    "short": "How Anthropic secures its agents",
    "url": "https://claude.com/resources/webinars/how-anthropic-secures-its-agents",
-   "desc": "The three layers Anthropic uses to keep its own AI agents safe, and steps you can apply to yours."
+   "desc": "The three layers Anthropic uses to keep its own AI agents safe, and steps you can apply to yours.",
+   "top": true,
+   "why": "Agents that can act inside your systems raise new security questions. Anthropic walks through the three layers it uses on its own agents, and how to apply them to yours. Watch it if you approve, build or secure AI agents."
   },
   {
    "date": "2026-12-10",
-   "sort": "1",
+   "sort": "0",
    "start": "8:00 AM",
    "end": "9:00 AM",
    "format": "livestream",
@@ -168,6 +107,38 @@
    "short": "AI @Work Live",
    "url": "https://developer.microsoft.com/en-us/reactor/events/27703/",
    "desc": "People share real AI projects from their work and what they learned along the way."
+  },
+  {
+   "date": "2026-12-10",
+   "start": "10:00 AM",
+   "end": "11:00 AM",
+   "format": "livestream",
+   "host": "OpenAI Academy",
+   "tags": [
+    "Builders"
+   ],
+   "title": "Codex bootcamp 201: Team workflows",
+   "short": "Codex bootcamp 201",
+   "url": "https://academy.openai.com/public/clubs/builders-etkn1/events/codex-bootcamp-201-team-workflows-d1w8vdodq7",
+   "desc": "How to set up Codex so a whole team gets consistent results: shared repository guidance, approvals, tool connections, reusable skills and automations.",
+   "top": true,
+   "why": "Most teams have a few people using coding agents in their own way. This session shows how to turn that into one shared setup. Watch it if you lead an engineering team or own its tooling.",
+   "sort": "1"
+  },
+  {
+   "date": "2026-12-11",
+   "start": "12:30 PM",
+   "end": "1:30 PM",
+   "format": "livestream",
+   "host": "OpenAI Academy",
+   "tags": [
+    "Families"
+   ],
+   "title": "ChatGPT for Parents",
+   "short": "ChatGPT for Parents",
+   "url": "https://academy.openai.com/public/events/chatgpt-for-parents-phjxjmsb3o",
+   "desc": "An introduction for parents and caregivers: everyday family uses, teen safeguards, parental controls and how to write a family AI agreement.",
+   "sort": "0"
   },
   {
    "date": "2026-12-15",
@@ -183,6 +154,36 @@
    "short": "Microsoft 365 Copilot for business",
    "url": "https://developer.microsoft.com/en-us/reactor/events/27796/",
    "desc": "How teams move from AI-assisted work to agents with the new Microsoft 365 Copilot, Copilot Cowork and Autopilot."
+  },
+  {
+   "date": "2026-12-16",
+   "start": "11:00 AM",
+   "end": "11:30 AM",
+   "format": "livestream",
+   "host": "OpenAI Academy",
+   "tags": [
+    "Veterans"
+   ],
+   "title": "ChatGPT for veterans: Make sense of VA benefits",
+   "short": "ChatGPT for veterans",
+   "url": "https://academy.openai.com/public/events/chatgpt-for-veterans-research-and-understand-va-benefits-vy391rqh2o",
+   "desc": "A 30-minute session on using ChatGPT to work through public VA guidance and prepare for a conversation with the VA. No AI experience needed.",
+   "sort": "0"
+  },
+  {
+   "date": "2026-12-17",
+   "start": "10:00 AM",
+   "end": "11:00 AM",
+   "format": "livestream",
+   "host": "OpenAI Academy",
+   "tags": [
+    "Builders"
+   ],
+   "title": "Codex bootcamp 301: Advanced automation",
+   "short": "Codex bootcamp 301",
+   "url": "https://academy.openai.com/public/clubs/builders-etkn1/events/codex-bootcamp-301-advanced-automation-mj6yly0sj7",
+   "desc": "The third Codex session for builders, on more advanced automation with coding agents.",
+   "sort": "0"
   }
  ],
  "courses": [
