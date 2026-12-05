@@ -1,65 +1,22 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-05",
  "talks": [
   {
-   "date": "2026-12-03",
-   "sort": "0",
-   "start": "7:00 AM",
-   "format": "livestream",
-   "host": "Salesforce",
-   "tags": [
-    "Free stream"
-   ],
-   "title": "Salesforce World Tour New York",
-   "short": "Salesforce World Tour NYC",
-   "url": "https://www.salesforce.com/plus/experience/world_tour_nyc_winter_2026",
-   "desc": "The main keynote streams free on Salesforce+, with news on Agentforce and Slack. Free registration.",
-   "end": "8:00 AM"
-  },
-  {
-   "date": "2026-12-03",
-   "sort": "1",
-   "start": "8:30 AM",
-   "end": "10:00 AM",
-   "format": "livestream",
-   "host": "AWS",
-   "tags": [
-    "Free stream"
-   ],
-   "title": "re:Invent Technical Innovations Keynote",
-   "short": "re:Invent Tech Innovations",
-   "url": "https://aws.amazon.com/events/reinvent/livestream/",
-   "desc": "Matt Wood and AWS leaders on new chips, security and the technology behind AI at scale."
-  },
-  {
-   "date": "2026-12-03",
+   "date": "2026-12-07",
    "start": "10:00 AM",
-   "end": "11:00 AM",
    "format": "livestream",
-   "host": "OpenAI Academy",
+   "host": "Fortune",
    "tags": [
-    "Builders"
-   ],
-   "title": "Codex bootcamp 101: Agentic coding",
-   "short": "Codex bootcamp 101",
-   "url": "https://academy.openai.com/public/clubs/builders-etkn1/events/codex-bootcamp-101-agentic-coding-v0jlg6j694",
-   "desc": "The first of three Codex sessions for builders. It covers the basics of handing coding tasks to an agent.",
-   "sort": "2"
-  },
-  {
-   "date": "2026-12-03",
-   "sort": "3",
-   "start": "11:20 AM",
-   "end": "11:50 AM",
-   "format": "webinar",
-   "host": "Anthropic",
-   "tags": [
+    "Free stream",
     "Leadership"
    ],
-   "title": "Engineers, agents, and Black Friday: what Shopify learned at peak",
-   "short": "What Shopify learned at peak",
-   "url": "https://claude.com/resources/webinars/engineers-agents-and-black-friday-what-shopify-learned-at-peak",
-   "desc": "Shopify's Head of Engineering, Farhan Thawar, on what Black Friday showed about its systems, people and AI agents."
+   "title": "Fortune Brainstorm AI 2026: AI Eats the World",
+   "short": "Fortune Brainstorm AI",
+   "url": "https://fortune.com/livestream",
+   "desc": "Two days of on-stage interviews with AI and business leaders, including Greg Brockman, Mustafa Suleyman, Fei-Fei Li, Reid Hoffman and Andrew Ng. The stream starts Monday at 10 AM PT on Fortune's livestream page.",
+   "top": true,
+   "why": "This is the one place this month where heads of OpenAI, Microsoft AI, Workday and Palo Alto Networks talk about where AI is going for business. Watch it if you set AI strategy, budgets or hiring plans for 2027.",
+   "sort": "0"
   },
   {
    "date": "2026-12-08",
@@ -121,8 +78,6 @@
    "short": "Codex bootcamp 201",
    "url": "https://academy.openai.com/public/clubs/builders-etkn1/events/codex-bootcamp-201-team-workflows-d1w8vdodq7",
    "desc": "How to set up Codex so a whole team gets consistent results: shared repository guidance, approvals, tool connections, reusable skills and automations.",
-   "top": true,
-   "why": "Most teams have a few people using coding agents in their own way. This session shows how to turn that into one shared setup. Watch it if you lead an engineering team or own its tooling.",
    "sort": "1"
   },
   {
@@ -141,6 +96,21 @@
    "sort": "0"
   },
   {
+   "date": "2026-12-14",
+   "start": "8:30 AM",
+   "end": "10:00 AM",
+   "format": "webinar",
+   "host": "Anthropic",
+   "tags": [
+    "Security"
+   ],
+   "title": "Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex",
+   "short": "Claude for security leaders",
+   "url": "https://claude.com/resources/webinars/claude-for-security-leaders-cyber-101-virtual-workshop-with-tenex",
+   "desc": "A hands-on workshop: see Claude Security find and track vulnerabilities, then build a triage workflow for a set of sample findings. No coding needed.",
+   "sort": "0"
+  },
+  {
    "date": "2026-12-15",
    "sort": "0",
    "start": "5:30 AM",
@@ -154,6 +124,21 @@
    "short": "Microsoft 365 Copilot for business",
    "url": "https://developer.microsoft.com/en-us/reactor/events/27796/",
    "desc": "How teams move from AI-assisted work to agents with the new Microsoft 365 Copilot, Copilot Cowork and Autopilot."
+  },
+  {
+   "date": "2026-12-15",
+   "start": "11:00 AM",
+   "end": "11:45 AM",
+   "format": "webinar",
+   "host": "Anthropic",
+   "tags": [
+    "Legal"
+   ],
+   "title": "How legal teams can get started with Claude",
+   "short": "Claude for legal teams",
+   "url": "https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude",
+   "desc": "Anthropic's Head of Claude for Legal shows contract review, research and drafting, including work inside Word and Outlook, with live Q&A.",
+   "sort": "1"
   },
   {
    "date": "2026-12-16",
@@ -184,6 +169,21 @@
    "url": "https://academy.openai.com/public/clubs/builders-etkn1/events/codex-bootcamp-301-advanced-automation-mj6yly0sj7",
    "desc": "The third Codex session for builders, on more advanced automation with coding agents.",
    "sort": "0"
+  },
+  {
+   "date": "2026-12-17",
+   "start": "10:00 AM",
+   "end": "11:00 AM",
+   "format": "webinar",
+   "host": "Anthropic",
+   "tags": [
+    "Leadership"
+   ],
+   "title": "From Claude Code to an AI-native SDLC",
+   "short": "Toward an AI-native SDLC",
+   "url": "https://claude.com/resources/webinars/from-claude-code-to-an-ai-native-sdlc",
+   "desc": "How engineering teams move past individual use of coding agents: find where work gets stuck between idea and release, and measure speed and quality together.",
+   "sort": "1"
   }
  ],
  "courses": [
