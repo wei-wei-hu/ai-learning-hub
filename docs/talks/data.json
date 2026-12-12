@@ -1,100 +1,6 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-12",
  "talks": [
-  {
-   "date": "2026-12-07",
-   "start": "10:00 AM",
-   "format": "livestream",
-   "host": "Fortune",
-   "tags": [
-    "Free stream",
-    "Leadership"
-   ],
-   "title": "Fortune Brainstorm AI 2026: AI Eats the World",
-   "short": "Fortune Brainstorm AI",
-   "url": "https://fortune.com/livestream",
-   "desc": "Two days of on-stage interviews with AI and business leaders, including Greg Brockman, Mustafa Suleyman, Fei-Fei Li, Reid Hoffman and Andrew Ng. The stream starts Monday at 10 AM PT on Fortune's livestream page.",
-   "top": true,
-   "why": "This is the one place this month where heads of OpenAI, Microsoft AI, Workday and Palo Alto Networks talk about where AI is going for business. Watch it if you set AI strategy, budgets or hiring plans for 2027.",
-   "sort": "0"
-  },
-  {
-   "date": "2026-12-08",
-   "sort": "0",
-   "start": "5:30 AM",
-   "end": "6:30 AM",
-   "format": "livestream",
-   "host": "Microsoft",
-   "tags": [
-    "Free stream"
-   ],
-   "title": "Ignite 2026: What's New, What's Next?",
-   "short": "Ignite 2026 recap",
-   "url": "https://developer.microsoft.com/en-us/reactor/events/27795/",
-   "desc": "A walkthrough of Microsoft's Ignite announcements on AI, Copilot, Azure and security, and what comes next."
-  },
-  {
-   "date": "2026-12-09",
-   "sort": "0",
-   "start": "10:00 AM",
-   "end": "11:00 AM",
-   "format": "webinar",
-   "host": "Anthropic",
-   "tags": [
-    "Security"
-   ],
-   "title": "How Anthropic secures its agents",
-   "short": "How Anthropic secures its agents",
-   "url": "https://claude.com/resources/webinars/how-anthropic-secures-its-agents",
-   "desc": "The three layers Anthropic uses to keep its own AI agents safe, and steps you can apply to yours.",
-   "top": true,
-   "why": "Agents that can act inside your systems raise new security questions. Anthropic walks through the three layers it uses on its own agents, and how to apply them to yours. Watch it if you approve, build or secure AI agents."
-  },
-  {
-   "date": "2026-12-10",
-   "sort": "0",
-   "start": "8:00 AM",
-   "end": "9:00 AM",
-   "format": "livestream",
-   "host": "Microsoft",
-   "tags": [
-    "Free stream"
-   ],
-   "title": "AI @Work Live: Real People, Real Projects, Real AI",
-   "short": "AI @Work Live",
-   "url": "https://developer.microsoft.com/en-us/reactor/events/27703/",
-   "desc": "People share real AI projects from their work and what they learned along the way."
-  },
-  {
-   "date": "2026-12-10",
-   "start": "10:00 AM",
-   "end": "11:00 AM",
-   "format": "livestream",
-   "host": "OpenAI Academy",
-   "tags": [
-    "Builders"
-   ],
-   "title": "Codex bootcamp 201: Team workflows",
-   "short": "Codex bootcamp 201",
-   "url": "https://academy.openai.com/public/clubs/builders-etkn1/events/codex-bootcamp-201-team-workflows-d1w8vdodq7",
-   "desc": "How to set up Codex so a whole team gets consistent results: shared repository guidance, approvals, tool connections, reusable skills and automations.",
-   "sort": "1"
-  },
-  {
-   "date": "2026-12-11",
-   "start": "12:30 PM",
-   "end": "1:30 PM",
-   "format": "livestream",
-   "host": "OpenAI Academy",
-   "tags": [
-    "Families"
-   ],
-   "title": "ChatGPT for Parents",
-   "short": "ChatGPT for Parents",
-   "url": "https://academy.openai.com/public/events/chatgpt-for-parents-phjxjmsb3o",
-   "desc": "An introduction for parents and caregivers: everyday family uses, teen safeguards, parental controls and how to write a family AI agreement.",
-   "sort": "0"
-  },
   {
    "date": "2026-12-14",
    "start": "8:30 AM",
@@ -123,7 +29,9 @@
    "title": "Frontier Transformation: Reimagining Business with the New Microsoft 365 Copilot",
    "short": "Microsoft 365 Copilot for business",
    "url": "https://developer.microsoft.com/en-us/reactor/events/27796/",
-   "desc": "How teams move from AI-assisted work to agents with the new Microsoft 365 Copilot, Copilot Cowork and Autopilot."
+   "desc": "How teams move from AI-assisted work to agents with the new Microsoft 365 Copilot, Copilot Cowork and Autopilot.",
+   "top": true,
+   "why": "Microsoft walks through how teams move from asking Copilot for help to handing whole tasks to agents in Microsoft 365. Watch it if your company runs on Microsoft 365 and you are planning how your team will work with agents next year."
   },
   {
    "date": "2026-12-15",
@@ -167,7 +75,7 @@
    "title": "Codex bootcamp 301: Advanced automation",
    "short": "Codex bootcamp 301",
    "url": "https://academy.openai.com/public/clubs/builders-etkn1/events/codex-bootcamp-301-advanced-automation-mj6yly0sj7",
-   "desc": "The third Codex session for builders, on more advanced automation with coding agents.",
+   "desc": "The third Codex session for builders: permissions and sandboxing, sub-agents, plan mode and memory, and how to fit Codex into code review and security checks.",
    "sort": "0"
   },
   {
@@ -184,6 +92,38 @@
    "url": "https://claude.com/resources/webinars/from-claude-code-to-an-ai-native-sdlc",
    "desc": "How engineering teams move past individual use of coding agents: find where work gets stuck between idea and release, and measure speed and quality together.",
    "sort": "1"
+  },
+  {
+   "date": "2026-12-17",
+   "sort": "2",
+   "start": "11:00 AM",
+   "end": "12:00 PM",
+   "format": "webinar",
+   "host": "Anthropic",
+   "tags": [
+    "Productivity"
+   ],
+   "title": "Meet Claude Duet: Your Proactive Agent for Work",
+   "short": "Meet Claude Duet",
+   "url": "https://claude.com/resources/webinars/meet-claude-duet",
+   "desc": "The team behind Claude Duet shows how the app reaches out first with what needs your attention, what a day with it looks like, and how it works alongside other Claude products. Live Q&A at the end.",
+   "top": true,
+   "why": "Claude Duet is built for people with a full calendar: it comes to you with what needs attention instead of waiting for a prompt. Watch it if you manage a busy inbox, a team or many projects and want to see what a proactive agent can take off your plate. No technical background needed."
+  },
+  {
+   "date": "2026-12-17",
+   "sort": "3",
+   "start": "11:00 AM",
+   "end": "12:00 PM",
+   "format": "webinar",
+   "host": "DATAVERSITY",
+   "tags": [
+    "Data"
+   ],
+   "title": "2026 Wrap-Up: What We Learned and Where We're Headed",
+   "short": "Data governance 2026 wrap-up",
+   "url": "https://www.dataversity.net/webinar/2026-wrap-up-what-we-learned-and-where-were-headed/",
+   "desc": "A year-end panel on data governance: what worked and what didn't in 2026, and predictions for the year ahead. Useful if your AI plans depend on clean, well-managed data."
   }
  ],
  "courses": [
