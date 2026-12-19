@@ -1,129 +1,97 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-19",
  "talks": [
   {
-   "date": "2026-12-14",
-   "start": "8:30 AM",
-   "end": "10:00 AM",
-   "format": "webinar",
-   "host": "Anthropic",
-   "tags": [
-    "Security"
-   ],
-   "title": "Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex",
-   "short": "Claude for security leaders",
-   "url": "https://claude.com/resources/webinars/claude-for-security-leaders-cyber-101-virtual-workshop-with-tenex",
-   "desc": "A hands-on workshop: see Claude Security find and track vulnerabilities, then build a triage workflow for a set of sample findings. No coding needed.",
-   "sort": "0"
-  },
-  {
-   "date": "2026-12-15",
+   "date": "2026-12-22",
    "sort": "0",
-   "start": "5:30 AM",
-   "end": "6:30 AM",
-   "format": "livestream",
-   "host": "Microsoft",
-   "tags": [
-    "Free stream"
-   ],
-   "title": "Frontier Transformation: Reimagining Business with the New Microsoft 365 Copilot",
-   "short": "Microsoft 365 Copilot for business",
-   "url": "https://developer.microsoft.com/en-us/reactor/events/27796/",
-   "desc": "How teams move from AI-assisted work to agents with the new Microsoft 365 Copilot, Copilot Cowork and Autopilot.",
-   "top": true,
-   "why": "Microsoft walks through how teams move from asking Copilot for help to handing whole tasks to agents in Microsoft 365. Watch it if your company runs on Microsoft 365 and you are planning how your team will work with agents next year."
-  },
-  {
-   "date": "2026-12-15",
-   "start": "11:00 AM",
-   "end": "11:45 AM",
-   "format": "webinar",
-   "host": "Anthropic",
-   "tags": [
-    "Legal"
-   ],
-   "title": "How legal teams can get started with Claude",
-   "short": "Claude for legal teams",
-   "url": "https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude",
-   "desc": "Anthropic's Head of Claude for Legal shows contract review, research and drafting, including work inside Word and Outlook, with live Q&A.",
-   "sort": "1"
-  },
-  {
-   "date": "2026-12-16",
-   "start": "11:00 AM",
-   "end": "11:30 AM",
-   "format": "livestream",
-   "host": "OpenAI Academy",
-   "tags": [
-    "Veterans"
-   ],
-   "title": "ChatGPT for veterans: Make sense of VA benefits",
-   "short": "ChatGPT for veterans",
-   "url": "https://academy.openai.com/public/events/chatgpt-for-veterans-research-and-understand-va-benefits-vy391rqh2o",
-   "desc": "A 30-minute session on using ChatGPT to work through public VA guidance and prepare for a conversation with the VA. No AI experience needed.",
-   "sort": "0"
-  },
-  {
-   "date": "2026-12-17",
    "start": "10:00 AM",
    "end": "11:00 AM",
-   "format": "livestream",
-   "host": "OpenAI Academy",
-   "tags": [
-    "Builders"
-   ],
-   "title": "Codex bootcamp 301: Advanced automation",
-   "short": "Codex bootcamp 301",
-   "url": "https://academy.openai.com/public/clubs/builders-etkn1/events/codex-bootcamp-301-advanced-automation-mj6yly0sj7",
-   "desc": "The third Codex session for builders: permissions and sandboxing, sub-agents, plan mode and memory, and how to fit Codex into code review and security checks.",
-   "sort": "0"
-  },
-  {
-   "date": "2026-12-17",
-   "start": "10:00 AM",
-   "end": "11:00 AM",
-   "format": "webinar",
-   "host": "Anthropic",
-   "tags": [
-    "Leadership"
-   ],
-   "title": "From Claude Code to an AI-native SDLC",
-   "short": "Toward an AI-native SDLC",
-   "url": "https://claude.com/resources/webinars/from-claude-code-to-an-ai-native-sdlc",
-   "desc": "How engineering teams move past individual use of coding agents: find where work gets stuck between idea and release, and measure speed and quality together.",
-   "sort": "1"
-  },
-  {
-   "date": "2026-12-17",
-   "sort": "2",
-   "start": "11:00 AM",
-   "end": "12:00 PM",
    "format": "webinar",
    "host": "Anthropic",
    "tags": [
     "Productivity"
    ],
-   "title": "Meet Claude Duet: Your Proactive Agent for Work",
-   "short": "Meet Claude Duet",
-   "url": "https://claude.com/resources/webinars/meet-claude-duet",
-   "desc": "The team behind Claude Duet shows how the app reaches out first with what needs your attention, what a day with it looks like, and how it works alongside other Claude products. Live Q&A at the end.",
    "top": true,
-   "why": "Claude Duet is built for people with a full calendar: it comes to you with what needs attention instead of waiting for a prompt. Watch it if you manage a busy inbox, a team or many projects and want to see what a proactive agent can take off your plate. No technical background needed."
+   "title": "Scheduled tasks: hand Claude the work you repeat every week",
+   "short": "Claude scheduled tasks",
+   "url": "https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat",
+   "desc": "Anthropic and Andela show how to have Claude run recurring work on a schedule, with live demos of a weekly digest, an inbox watch and a morning brief, then live Q&A.",
+   "why": "If you spend Monday mornings pulling the same reports or checking the same inboxes, this shows how to hand that work to Claude and have it run on its own. Watch it if you manage recurring updates for a team and want a first task set up before the new year."
   },
   {
-   "date": "2026-12-17",
-   "sort": "3",
-   "start": "11:00 AM",
-   "end": "12:00 PM",
-   "format": "webinar",
-   "host": "DATAVERSITY",
+   "date": "2027-01-04",
+   "sort": "0",
+   "start": "7:00 PM",
+   "format": "livestream",
+   "host": "Samsung",
    "tags": [
-    "Data"
+    "CES 2027"
    ],
-   "title": "2026 Wrap-Up: What We Learned and Where We're Headed",
-   "short": "Data governance 2026 wrap-up",
-   "url": "https://www.dataversity.net/webinar/2026-wrap-up-what-we-learned-and-where-were-headed/",
-   "desc": "A year-end panel on data governance: what worked and what didn't in 2026, and predictions for the year ahead. Useful if your AI plans depend on clean, well-managed data."
+   "title": "Samsung at CES 2027: The First Look",
+   "short": "Samsung The First Look",
+   "url": "https://news.samsung.com/us/samsung-electronics-unveils-wide-range-new-2027-products-the-first-look/",
+   "desc": "Samsung's CEO TM Roh opens CES with the company's 2027 lineup, including new AI features for TVs and home devices. Streams on Samsung Newsroom, YouTube and Samsung TV Plus."
+  },
+  {
+   "date": "2027-01-05",
+   "sort": "0",
+   "start": "10:00 AM",
+   "format": "livestream",
+   "host": "AMD",
+   "tags": [
+    "CES 2027"
+   ],
+   "title": "AMD at CES 2027",
+   "short": "AMD at CES",
+   "url": "https://www.amd.com/en/corporate/events/ces.html",
+   "desc": "AMD's Jack Huynh covers AI PCs, AI agents, enterprise AI and physical AI for robots and cars. Free livestream on AMD's CES page."
+  },
+  {
+   "date": "2027-01-05",
+   "sort": "1",
+   "start": "3:00 PM",
+   "end": "5:30 PM",
+   "format": "livestream",
+   "host": "Intel",
+   "tags": [
+    "CES 2027"
+   ],
+   "title": "Intel Global Flagship Event at CES 2027",
+   "short": "Intel at CES",
+   "url": "https://www.intel.com/content/www/us/en/events/ces.html",
+   "desc": "Intel's leaders talk about AI agents that take action, what a finished task costs to run, and AI in robots and edge devices. In person is invite-only; the keynote streams publicly."
+  },
+  {
+   "date": "2027-01-05",
+   "sort": "2",
+   "start": "4:00 PM",
+   "end": "5:00 PM",
+   "format": "livestream",
+   "host": "Leland",
+   "tags": [
+    "Careers"
+   ],
+   "title": "AI in 2027: What's coming, what's changing and what it means for you",
+   "short": "AI in 2027",
+   "url": "https://www.joinleland.com/livestreams/ai-in-2027-whats-coming-whats-changing-and-what-it-means-for-you-810171",
+   "desc": "A free live session on where AI is heading next year: agents, reasoning models, robotics, how companies will use AI and which skills are in demand. Open Q&A at the end."
+  },
+  {
+   "date": "2027-01-06",
+   "sort": "0",
+   "start": "5:00 PM",
+   "end": "6:30 PM",
+   "format": "livestream",
+   "host": "Lenovo",
+   "tags": [
+    "CES 2027"
+   ],
+   "top": true,
+   "title": "Lenovo Tech World @ CES 2027, live from Sphere",
+   "short": "Lenovo Tech World at CES",
+   "url": "https://www.lenovo.com/us/en/events/techworld/",
+   "desc": "Lenovo's CEO Yuanqing Yang hosts Yann LeCun, AMD's Lisa Su, Intel's Lip-Bu Tan and NVIDIA's Nick Parker on personal AI across devices and AI for business. Streams live worldwide.",
+   "why": "It puts the heads of AMD and Intel and AI pioneer Yann LeCun on one stage to talk about where AI on your laptop and in your company is going in 2027. Watch it if you make technology or budget decisions for a team and want the big picture from CES in 90 minutes."
   }
  ],
  "courses": [
