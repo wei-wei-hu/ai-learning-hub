@@ -1,23 +1,6 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-26",
  "talks": [
-  {
-   "date": "2026-12-22",
-   "sort": "0",
-   "start": "10:00 AM",
-   "end": "11:00 AM",
-   "format": "webinar",
-   "host": "Anthropic",
-   "tags": [
-    "Productivity"
-   ],
-   "top": true,
-   "title": "Scheduled tasks: hand Claude the work you repeat every week",
-   "short": "Claude scheduled tasks",
-   "url": "https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat",
-   "desc": "Anthropic and Andela show how to have Claude run recurring work on a schedule, with live demos of a weekly digest, an inbox watch and a morning brief, then live Q&A.",
-   "why": "If you spend Monday mornings pulling the same reports or checking the same inboxes, this shows how to hand that work to Claude and have it run on its own. Watch it if you manage recurring updates for a team and want a first task set up before the new year."
-  },
   {
    "date": "2027-01-04",
    "sort": "0",
@@ -92,6 +75,38 @@
    "url": "https://www.lenovo.com/us/en/events/techworld/",
    "desc": "Lenovo's CEO Yuanqing Yang hosts Yann LeCun, AMD's Lisa Su, Intel's Lip-Bu Tan and NVIDIA's Nick Parker on personal AI across devices and AI for business. Streams live worldwide.",
    "why": "It puts the heads of AMD and Intel and AI pioneer Yann LeCun on one stage to talk about where AI on your laptop and in your company is going in 2027. Watch it if you make technology or budget decisions for a team and want the big picture from CES in 90 minutes."
+  },
+  {
+   "date": "2027-01-12",
+   "sort": "0",
+   "start": "8:00 AM",
+   "end": "9:00 AM",
+   "format": "webinar",
+   "host": "DataCamp × AWS",
+   "tags": [
+    "AI at work"
+   ],
+   "title": "AI in AWS 2027: quick AI wins with the data you already have",
+   "short": "Quick AI wins on AWS",
+   "url": "https://www.datacamp.com/webinars/ai-in-aws-2027",
+   "desc": "A free live session with AWS on getting fast results from AI using the data and systems a team already runs, including asking questions of a data warehouse in plain language. Repeats Thursday, January 14 at 8 AM PT."
+  },
+  {
+   "date": "2027-01-14",
+   "sort": "0",
+   "start": "8:00 AM",
+   "end": "9:00 AM",
+   "format": "webinar",
+   "host": "Gartner",
+   "tags": [
+    "Planning"
+   ],
+   "top": true,
+   "title": "The 2027 Planning Guide: AI, Agents and Analytics Priorities",
+   "short": "Gartner 2027 AI planning guide",
+   "url": "https://www.gartner.com/en/webinar/1055946/2034045-the-2027-planning-guide-ai-agents-and-analytics-priorities",
+   "desc": "Gartner analyst Georgia O'Callaghan covers how to choose AI investments by business value and risk, what it takes to scale AI agents across a company, and the governance and skills that go with it. Register with a work email.",
+   "why": "If you are setting AI budgets or deciding which AI projects your team takes on in 2027, this gives you an analyst's view of where to spend first and what to put off. Watch it if you lead a team and need a simple way to rank AI ideas by value and risk."
   }
  ],
  "courses": [
