@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="index, follow, noai, noimageai">
+<meta name="copyright" content="© 2026 Weiwei Hu. All rights reserved.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Prompts · AI Learning Hub</title>
+<meta name="description" content="Useful AI prompts for everyday work, sent to your inbox every week. From AI Learning Hub by Weiwei Hu.">
+<meta property="og:title" content="AI Prompts · AI Learning Hub">
+<meta property="og:description" content="Useful AI prompts for everyday work, in your inbox every week.">
+<meta property="og:url" content="https://wei-wei-hu.github.io/ai-learning-hub/prompts/">
+<meta property="og:image" content="https://wei-wei-hu.github.io/ai-learning-hub/cover.png">
+<link rel="canonical" href="https://wei-wei-hu.github.io/ai-learning-hub/prompts/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%2216%22 fill=%22%23E4F27A%22/%3E%3Ctext x=%2216%22 y=%2221%22 text-anchor=%22middle%22 font-family=%22Georgia,serif%22 font-size=%2214%22 font-weight=%22700%22 fill=%22%23151515%22%3EAI%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Montserrat:wght@200;300;400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light;--ink:#151515;--text:#4A4A50;--muted:#7C7F88;--lime:#E4F27A;--lime-2:#F4FAC8;--lime-ink:#4B5600;--lav:#E6E0F8;--lav-ink:#5A4A9A;--sage:#D7E6D9;--sage-ink:#2F5A3E;--sky:#CFE3F1;--sky-2:#EAF3FA;--sky-ink:#2C5877;--coral:#F7D4CC;--coral-ink:#8A3B2A;--body:Montserrat,system-ui,sans-serif;--serif:"Instrument Serif",Georgia,serif;--shadow:0 16px 40px -18px rgba(60,40,80,.28)}
+*{box-sizing:border-box}
+html{background:#E6ECE3;scroll-behavior:smooth}
+body{margin:0;min-height:100vh;font-family:var(--body);color:var(--ink);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;background:radial-gradient(900px 600px at 8% 0%,#EEF2E9 0%,transparent 60%),radial-gradient(800px 600px at 100% 100%,#E4E0F2 0%,transparent 55%),linear-gradient(160deg,#E3E9E0 0%,#D8DFD7 55%,#E2E2E6 100%)}
+a{color:inherit}
+.wrap{max-width:1104px;margin:0 auto;padding:40px 56px 80px}
+@media (max-width:900px){.wrap{padding:28px 32px 64px}}
+@media (max-width:600px){.wrap{padding:16px 16px 56px}}
+h1,h2,h3{margin:0;letter-spacing:-.02em}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.hubnav{display:flex;align-items:center;gap:4px;background:#141414;border-radius:999px;padding:6px;box-shadow:0 14px 28px -16px rgba(0,0,0,.5)}
+.hubnav a{color:rgba(255,255,255,.75);font:600 13.5px var(--body);padding:9px 16px;border-radius:999px;text-decoration:none}
+.hubnav a.on{background:#fff;color:#141414}.hubnav a:hover{color:#fff}.hubnav a.on:hover{color:#141414}
+.btplink .btp{height:56px;width:auto;display:block}
+@media (max-width:760px){.btplink{display:none}.hubnav a{padding:8px 11px;font-size:13px}.hubnav .lg{display:none}}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 18px;border-radius:999px;font:600 14px var(--body);text-decoration:none;white-space:nowrap;cursor:pointer;background:#151515;color:#fff;border:0;transition:transform .15s}
+.pill:hover{transform:translateY(-1px)}
+.pill i{font-style:normal}
+.pill.big{height:52px;padding:0 24px;font-size:15px}
+/* hero */
+.hero{position:relative;margin-top:22px;padding:44px 48px 40px;border-radius:32px;background:#E4DDFA;border:1px solid rgba(255,255,255,.7);box-shadow:0 24px 48px -28px rgba(60,70,60,.35),inset 0 1px 0 rgba(255,255,255,.9);overflow:hidden;display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center}
+.hero::after{content:"";position:absolute;width:420px;height:420px;right:-120px;top:-180px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.55),transparent 65%);pointer-events:none}
+@media (max-width:900px){.hero{grid-template-columns:1fr;padding:30px 24px 28px;gap:26px}}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;background:var(--lime);border-radius:999px;padding:6px 14px}
+.hero h1{font-weight:600;font-size:clamp(44px,7vw,80px);letter-spacing:-.035em;line-height:1;margin:16px 0 14px}
+.hero h1 em{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.01em}
+.lede{font-size:clamp(17px,1.9vw,21px);font-weight:600;margin:0 0 22px;max-width:30ch}
+.join-k{font-size:14px;font-weight:600;color:var(--lav-ink);margin:0 0 10px}
+.signup{display:flex;gap:6px;background:#fff;border:1px solid #151515;padding:5px;border-radius:999px;max-width:480px;position:relative}
+.signup input{flex:1 1 180px;min-width:0;border:0;background:transparent;font:inherit;font-size:16px;padding:0 16px;outline:none}
+.signup:focus-within{box-shadow:0 0 0 3px var(--lime)}
+@media (max-width:480px){.signup{flex-direction:column;border-radius:26px}.signup input{flex:none;padding:12px 14px}.signup .pill{width:100%}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+#signup-msg{margin:10px 4px 0;font-size:15px;color:var(--text)}
+.done h3{font-size:26px;font-weight:600;margin:10px 0 4px}
+.done p{margin:0;color:var(--text)}
+/* hero stack */
+.stack{position:relative;z-index:1;display:grid;gap:12px}
+.mini{background:rgba(255,255,255,.78);border:1.5px solid rgba(255,255,255,.95);border-radius:24px;padding:16px 18px;box-shadow:var(--shadow);display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center}
+.mini .n{font-weight:200;font-size:46px;line-height:.85;letter-spacing:-.04em}
+.mini b{display:block;font-size:15.5px;line-height:1.3}
+.mini small{font-size:13px;color:var(--muted)}
+.mini:nth-child(2){margin-left:28px}.mini:nth-child(3){margin-left:56px}
+@media (max-width:560px){.mini:nth-child(2),.mini:nth-child(3){margin-left:0}}
+/* sections */
+.sec{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin:52px 0 18px}
+.sec h2{font-weight:300;font-size:clamp(30px,4.5vw,44px);line-height:1.1}
+.sec h2 em{font-family:var(--serif);font-style:italic;font-weight:400}
+.sec p{margin:0;color:var(--muted);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media (max-width:900px){.grid{grid-template-columns:1fr}}
+.card{border-radius:28px;padding:24px;box-shadow:var(--shadow);border:1.5px solid rgba(255,255,255,.9);display:flex;flex-direction:column;gap:12px;min-width:0}
+.c1{background:linear-gradient(170deg,var(--sage) 0%,#fff 70%)}
+.c2{background:linear-gradient(170deg,var(--sky) 0%,#fff 70%)}
+.c3{background:linear-gradient(170deg,var(--coral) 0%,#fff 70%)}
+.tag{align-self:flex-start;display:inline-flex;font-size:12px;font-weight:600;padding:4px 11px;border-radius:999px;background:#fff}
+.card h3{font-size:20px;font-weight:600;line-height:1.3}
+.card .use{margin:0;font-size:14.5px;color:var(--text)}
+.locked{position:relative;flex:1;min-height:150px;background:rgba(255,255,255,.85);border-radius:18px;padding:18px 16px;display:flex;flex-direction:column;gap:10px;overflow:hidden}
+.locked span{height:11px;border-radius:6px;background:rgba(21,21,21,.12);filter:blur(1.5px)}
+.locked span.s{width:60%}
+.unlock{position:absolute;inset:auto 12px 12px 12px;display:flex;align-items:center;justify-content:center;gap:8px;height:42px;border-radius:999px;background:#151515;color:#fff;font:600 13.5px var(--body);text-decoration:none}
+.unlock:hover{background:#2a2a2a}
+/* what you get */
+.gets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media (max-width:900px){.gets{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.gets{grid-template-columns:1fr}}
+.get{background:rgba(255,255,255,.62);border:1px solid rgba(255,255,255,.8);border-radius:24px;padding:20px;box-shadow:var(--shadow)}
+.get .n{font-weight:200;font-size:44px;line-height:.9;letter-spacing:-.04em}
+.get b{display:block;margin:10px 0 4px;font-size:16px}
+.get p{margin:0;font-size:14px;color:var(--text)}
+.getlist{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:44px;border-radius:28px;padding:28px 32px;box-shadow:var(--shadow);background:linear-gradient(160deg,var(--lime) 0%,var(--lime-2) 100%)}
+.getlist h2{font-weight:300;font-size:clamp(24px,3vw,32px);line-height:1.15;max-width:24ch}
+.getlist h2 b{font-weight:700}
+.getlist p{margin:8px 0 0;color:var(--lime-ink);font-size:15px}
+/* footer */
+.closer{padding:48px 0 10px;text-align:center}
+.follow-label{margin:0 0 16px;font-weight:600;font-size:24px}
+.social-row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;max-width:1000px;margin:0 auto}
+.social-pill{display:flex;align-items:center;justify-content:center;gap:8px;height:42px;padding:0 10px;border-radius:999px;font:600 14px var(--body);color:#141414;text-decoration:none;border:1.5px solid rgba(20,20,20,.14);box-shadow:0 10px 20px -14px rgba(40,50,40,.6);white-space:nowrap;transition:transform .15s,border-color .15s}
+.social-pill:hover{transform:translateY(-3px);border-color:#141414}
+.social-pill svg{flex:none;width:16px;height:16px}
+.social-row .social-pill:nth-child(1){background:#fff;border-color:#141414}
+.social-row .social-pill:nth-child(2){background:#CFE3C9}
+.social-row .social-pill:nth-child(3){background:#CFE4F5}
+.social-row .social-pill:nth-child(4){background:#F4F1FF}
+.social-row .social-pill:nth-child(5){background:#F7D4CC}
+@media (max-width:760px){.social-row{grid-template-columns:repeat(2,minmax(0,1fr));max-width:400px}.social-row .social-pill:nth-child(1){grid-column:1/-1}}
+.foot{margin:26px 0 0;font-size:12px;color:#8C8C92}
+@media (min-width:1100px){.foot{white-space:nowrap}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <nav class="top">
+    <div class="hubnav" role="navigation" aria-label="Main"><a href="../">Hub</a><a href="../pathway/"><span class="lg">AI Learning </span>Pathway</a><a href="../talks/"><span class="lg">Upcoming AI </span>Talks</a><a class="on" href="./"><span class="lg">AI </span>Prompts</a></div>
+    <a class="btplink" href="https://behindprompt.substack.com/" target="_blank" rel="noopener" title="Behind The Prompt newsletter"><img class="btp" src="../assets/behind-the-prompt-logo.png" alt="Behind The Prompt newsletter" width="96" height="56"></a>
+  </nav>
+
+  <header class="hero">
+    <div style="position:relative;z-index:1">
+      <span class="kick">New prompts every week</span>
+      <h1>AI <em>Prompts</em></h1>
+      <p class="lede">Useful AI prompts for everyday work, sent to your inbox every week.</p>
+      <div id="join">
+        <div class="join-form">
+          <p class="join-k">Get useful prompts in your inbox every week.</p>
+          <form class="signup" id="signup" novalidate>
+            <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+            <label for="email" class="sr">Your email</label>
+            <input id="email" type="email" name="email" placeholder="you@work.com" autocomplete="email" required>
+            <button class="pill" type="submit">Send me prompts <i aria-hidden="true">›</i></button>
+          </form>
+          <p id="signup-msg" role="status" aria-live="polite" hidden></p>
+        </div>
+        <div class="done" id="join-done" hidden>
+          <span class="kick">Subscribed</span>
+          <h3 id="join-h">You're in.</h3>
+          <p id="join-p">Your first prompts arrive this week.</p>
+        </div>
+      </div>
+    </div>
+    <div class="stack" aria-hidden="true">
+      <div class="mini"><span class="n">01</span><span><b>Ready to copy and paste</b><small>Works in ChatGPT, Claude and other assistants</small></span></div>
+      <div class="mini"><span class="n">02</span><span><b>Made for real work</b><small>Emails, meetings, reports, plans and decisions</small></span></div>
+      <div class="mini"><span class="n">03</span><span><b>Tips on how to use each one</b><small>What to fill in and how to check the answer</small></span></div>
+    </div>
+  </header>
+
+  <div class="sec"><h2>A look at this week's <em>prompts</em></h2><p>Subscribe to see the full prompts.</p></div>
+  <section class="grid">
+    <article class="card c1">
+      <span class="tag">Meetings</span>
+      <h3>Turn meeting notes into next steps</h3>
+      <p class="use">Use it right after a meeting to send a clear follow-up.</p>
+      <div class="locked" aria-label="Prompt unlocks when you subscribe"><span></span><span></span><span></span><span class="s"></span><a class="unlock" href="#signup"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Subscribe to see the prompt</a></div>
+    </article>
+    <article class="card c2">
+      <span class="tag">Writing</span>
+      <h3>Get honest feedback on a draft</h3>
+      <p class="use">Use it before you send an important email, memo or post.</p>
+      <div class="locked" aria-label="Prompt unlocks when you subscribe"><span></span><span></span><span></span><span class="s"></span><a class="unlock" href="#signup"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Subscribe to see the prompt</a></div>
+    </article>
+    <article class="card c3">
+      <span class="tag">Decisions</span>
+      <h3>Think through a decision</h3>
+      <p class="use">Use it when you have a few options and need to pick one.</p>
+      <div class="locked" aria-label="Prompt unlocks when you subscribe"><span></span><span></span><span></span><span class="s"></span><a class="unlock" href="#signup"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Subscribe to see the prompt</a></div>
+    </article>
+  </section>
+
+  <div class="sec"><h2>What you <em>get</em></h2><p>Every week, free.</p></div>
+  <section class="gets">
+    <div class="get"><span class="n">01</span><b>Fresh prompts</b><p>A small set of tested prompts for common work tasks.</p></div>
+    <div class="get"><span class="n">02</span><b>For your role</b><p>Prompts for professionals, managers and leaders.</p></div>
+    <div class="get"><span class="n">03</span><b>How to use them</b><p>Short notes on what to fill in and when each prompt helps.</p></div>
+    <div class="get"><span class="n">04</span><b>Better results</b><p>Simple ways to check and improve what the AI gives you.</p></div>
+  </section>
+
+  <section class="getlist">
+    <div><h2>Get <b>useful AI prompts</b> in your inbox.</h2><p>Every week, ready to copy and use.</p></div>
+    <a class="pill big" href="#signup">Sign up free <i aria-hidden="true">›</i></a>
+  </section>
+
+  <section class="closer">
+    <a href="https://behindprompt.substack.com/" target="_blank" rel="noopener"><img src="../assets/behind-the-prompt-logo.png" alt="Behind The Prompt newsletter" width="180" style="display:block;height:auto;margin:0 auto 14px"></a>
+    <p class="follow-label">Created by Weiwei Hu</p>
+    <div class="social-row"><a class="social-pill" href="../talks/">Upcoming AI Talks <span aria-hidden="true">›</span></a><a class="social-pill" href="https://www.linkedin.com/in/weiweihu/" target="_blank" rel="noopener"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>LinkedIn</a><a class="social-pill" href="https://github.com/wei-wei-hu/ai-learning-hub" target="_blank" rel="noopener"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>GitHub</a><a class="social-pill" href="https://weiweihu.carrd.co/" target="_blank" rel="noopener"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>Website</a><a class="social-pill" href="https://behindprompt.substack.com/" target="_blank" rel="noopener"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>Newsletter</a></div>
+    <p class="foot">Created by <a href="https://weiweihu.carrd.co/" target="_blank" rel="noopener">Weiwei Hu</a> · © 2026 Weiwei Hu. All rights reserved. · Independent guide, not affiliated with OpenAI, Anthropic or other AI companies · <a href="https://forms.gle/9DdkzDKoyQURQJJZ9" target="_blank" rel="noopener">Give feedback</a>.</p>
+  </section>
+</div>
+
+<script>
+// Signup form address (ends in /exec)
+var PROMPTS = { scriptUrl: "" };
+(function(){
+  var f=document.getElementById('signup'),m=document.getElementById('signup-msg');
+  function say(t,bad){m.hidden=false;m.textContent=t;m.style.color=bad?'#a12':'';}
+  function done(st){
+    document.querySelector('.join-form').hidden=true;document.getElementById('join-done').hidden=false;
+    if(st==='paid'||st==='free'){document.getElementById('join-h').textContent="You're already subscribed.";document.getElementById('join-p').hidden=true;}
+  }
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=f.email.value.trim(),b=f.querySelector('button');
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){say('Please enter a valid email.',true);return;}
+    b.disabled=true;say('Adding you…');
+    if(!PROMPTS.scriptUrl){say('Signups open very soon. Please check back shortly.',true);b.disabled=false;return;}
+    fetch(PROMPTS.scriptUrl,{method:'POST',headers:{'content-type':'text/plain;charset=utf-8'},body:JSON.stringify({action:'subscribe',email:email,website:f.website.value,source:'prompts page',list:'prompts'})})
+      .then(function(r){return r.json().catch(function(){return {ok:false};});})
+      .then(function(j){if(j.ok){done(j.status);}else{say(j.error||'Something went wrong. Please try again.',true);}})
+      .catch(function(){say('Something went wrong. Please try again.',true);})
+      .then(function(){b.disabled=false;});
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,17 +1,18 @@
 <a id="top"></a>
 
 <p align="center">
-  <a href="https://wei-wei-hu.github.io/ai-learning-hub/"><img src="./docs/cover.png" alt="AI Learning Hub by Weiwei Hu, with two free features: AI Learning Pathway and Upcoming AI Talks." width="100%"></a>
+  <a href="https://wei-wei-hu.github.io/ai-learning-hub/"><img src="./docs/cover.png" alt="AI Learning Hub by Weiwei Hu: AI Learning Pathway, Upcoming AI Talks and AI Prompts." width="100%"></a>
 </p>
 
 <h1 align="center">AI Learning Hub</h1>
 
-<p align="center"><strong>Two free ways to keep learning AI: a step-by-step learning pathway, and the best AI talks each week.</strong></p>
+<p align="center"><strong>Free ways to keep learning AI: a step-by-step learning pathway, the best AI talks each week, and useful AI prompts in your inbox.</strong></p>
 
 <p align="center">
   <a href="https://wei-wei-hu.github.io/ai-learning-hub/"><img alt="Site: live" src="https://img.shields.io/badge/site-live-7fb3dd"></a>
   <a href="#ai-learning-pathway"><img alt="AI Learning Pathway: 22 lessons" src="https://img.shields.io/badge/AI%20Learning%20Pathway-22%20lessons-e0c24a"></a>
   <a href="#upcoming-ai-talks"><img alt="Upcoming AI Talks: weekly" src="https://img.shields.io/badge/Upcoming%20AI%20Talks-weekly-c9e35a"></a>
+  <a href="#ai-prompts"><img alt="AI Prompts: weekly" src="https://img.shields.io/badge/AI%20Prompts-weekly-f2a99a"></a>
   <a href="./LICENSE"><img alt="License: All rights reserved" src="https://img.shields.io/badge/license-all%20rights%20reserved-555555"></a>
 </p>
 
@@ -21,7 +22,7 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 ### [AI Learning Pathway →](https://wei-wei-hu.github.io/ai-learning-hub/pathway/)
 
@@ -33,7 +34,7 @@ Learn AI and AI agents step by step with official OpenAI and Anthropic courses a
 - Progress tracking on the site
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 ### [Upcoming AI Talks →](https://wei-wei-hu.github.io/ai-learning-hub/talks/)
 
@@ -44,6 +45,18 @@ Free AI talks, keynotes and webinars, picked and checked each week.
 - Verified dates and times
 - Free self-paced courses
 - The full list in your inbox
+
+</td>
+<td width="33%" valign="top">
+
+### [AI Prompts →](https://wei-wei-hu.github.io/ai-learning-hub/prompts/)
+
+Useful AI prompts for everyday work, sent to your inbox every week.
+
+- Ready to copy and paste
+- Made for real work
+- Tips on how to use each one
+- For professionals, managers and leaders
 
 </td>
 </tr>
@@ -64,6 +77,19 @@ A weekly list of free AI talks, keynotes, webinars and livestreams from leading 
 - **In your inbox.** Get the full list of top AI talks by email every week.
 
 [See this week's talks and get the list →](https://wei-wei-hu.github.io/ai-learning-hub/talks/)
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
+## AI Prompts
+
+Useful AI prompts for everyday work, sent to your inbox every week.
+
+- **Ready to use.** Copy, fill in a few details, and paste into ChatGPT, Claude or another assistant.
+- **Made for real work.** Emails, meetings, reports, plans and decisions.
+- **How to use them.** Short notes on what to fill in and when each prompt helps.
+- **In your inbox.** New prompts by email every week.
+
+[Get the prompts →](https://wei-wei-hu.github.io/ai-learning-hub/prompts/)
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
