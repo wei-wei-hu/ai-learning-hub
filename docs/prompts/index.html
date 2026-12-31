@@ -137,7 +137,7 @@ h1,h2,h3{margin:0;letter-spacing:-.02em}
         <div class="done" id="join-done" hidden>
           <span class="kick">Subscribed</span>
           <h3 id="join-h">You're in.</h3>
-          <p id="join-p">Your free month starts today. Your first prompts arrive this week.</p>
+          <p id="join-p">Your 30-day free trial starts today. Your first prompts arrive this week.</p>
         </div>
       </div>
     </div>
@@ -199,7 +199,7 @@ var PROMPTS = { scriptUrl: "https://script.google.com/macros/s/AKfycbyssHpj3iEJb
   function say(t,bad){m.hidden=false;m.textContent=t;m.style.color=bad?'#a12':'';}
   function done(st){
     document.querySelector('.join-form').hidden=true;document.getElementById('join-done').hidden=false;
-    if(st==='ended'){document.getElementById('join-h').textContent="Your free month has ended.";document.getElementById('join-p').textContent="We've emailed you a link to subscribe.";}
+    if(st==='ended'){document.getElementById('join-h').textContent="Your free trial has ended.";document.getElementById('join-p').textContent="We've emailed you a link to subscribe.";}
     else if(st==='paid'||st==='free'){document.getElementById('join-h').textContent="You're already subscribed.";document.getElementById('join-p').hidden=true;}
   }
   f.addEventListener('submit',function(e){

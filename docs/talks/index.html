@@ -497,9 +497,9 @@ var TALKS = { scriptUrl: "https://script.google.com/macros/s/AKfycbyssHpj3iEJb2M
   function done(st,email){
     var J=document.getElementById('join'),D=document.getElementById('join-done'),H=document.getElementById('join-h'),P=document.getElementById('join-p'),T=document.getElementById('join-tag');
     J.querySelector('.join-form').hidden=true;D.hidden=false;J.classList.add('done');
-    if(st==='ended'){T.textContent='Free month used';H.textContent="Your free month has ended.";P.textContent="We've emailed you a link to subscribe.";P.hidden=false;}
+    if(st==='ended'){T.textContent='Free trial used';H.textContent="Your free trial has ended.";P.textContent="We've emailed you a link to subscribe.";P.hidden=false;}
     else if(st==='paid'||st==='free'){H.textContent="You're already subscribed.";}
-    else{T.textContent='Free month';H.textContent="You're in.";P.textContent='Your free month starts today. The next list arrives this week.';P.hidden=false;}
+    else{T.textContent='Free trial';H.textContent="You're in.";P.textContent='Your 30-day free trial starts today. The next list arrives this week.';P.hidden=false;}
   }
   f.addEventListener('submit',function(e){
     e.preventDefault();
