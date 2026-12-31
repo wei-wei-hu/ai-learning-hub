@@ -1,0 +1,132 @@
+/* AI Learning Hub: shared glass + bento layer for every page.
+   Loaded last on each page so it sits on top of the page's own styles. */
+:root{
+  --h-ink:#141414;
+  --h-sage:#D6E4D2;--h-sage2:#EAF1E6;
+  --h-sky:#CBE1F2;--h-sky2:#E9F3FB;
+  --h-lav:#E2DAFA;--h-lav2:#F2EEFF;
+  --h-coral:#F6D2C8;--h-coral2:#FCEBE5;
+  --h-lime:#E4F27A;--h-lime2:#F5FAD0;
+  --h-taupe:#B9B39C;
+  --h-glass:linear-gradient(150deg,rgba(255,255,255,.80) 0%,rgba(255,255,255,.48) 100%);
+  --h-edge:rgba(255,255,255,.95);
+  --h-shadow:0 30px 60px -32px rgba(48,58,72,.42),0 2px 6px -2px rgba(48,58,72,.08),inset 0 1px 0 #fff,inset 0 -14px 28px -18px rgba(255,255,255,.7);
+  --h-shadow-hover:0 38px 70px -30px rgba(48,58,72,.5),0 2px 6px -2px rgba(48,58,72,.08),inset 0 1px 0 #fff;
+}
+
+/* ---------- ambient background: soft color light + thin arcs ---------- */
+html{background:linear-gradient(160deg,#E4EAE1 0%,#D9E0D8 50%,#E3E2E9 100%) fixed;background-color:#DDE3DA}
+body.hub{background:transparent!important;position:relative}
+body.hub::before{content:"";position:fixed;inset:-10vmax;z-index:-2;pointer-events:none;
+  background:
+    radial-gradient(32vmax 32vmax at 8% 6%,rgba(226,218,250,.95),transparent 70%),
+    radial-gradient(30vmax 30vmax at 96% 18%,rgba(203,225,242,.9),transparent 70%),
+    radial-gradient(28vmax 28vmax at 86% 96%,rgba(246,210,200,.8),transparent 70%),
+    radial-gradient(26vmax 26vmax at 6% 92%,rgba(228,242,122,.38),transparent 70%),
+    radial-gradient(24vmax 24vmax at 50% 50%,rgba(234,241,230,.7),transparent 70%);
+  filter:blur(10px)}
+body.hub::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.75;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 900' preserveAspectRatio='none'%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='1.4'%3E%3Cpath d='M330 -20C300 160 250 240 120 330'/%3E%3Cpath d='M-20 360C280 300 520 340 760 520S1180 760 1460 700'/%3E%3Cpath d='M1100 920C1160 760 1300 680 1460 660'/%3E%3C/g%3E%3C/svg%3E") center/100% 100% no-repeat}
+
+/* ---------- shared pieces ---------- */
+body.hub.hub-home .nav,body.hub .hubnav{background:rgba(20,20,20,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 18px 34px -18px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.12)}
+body.hub.hub-home .nav a.on,body.hub .hubnav a.on{box-shadow:0 4px 12px -4px rgba(0,0,0,.35)}
+
+/* glowing color orb inside every lavender hero (the glass-sphere look) */
+body.hub .hero.glass,body.hub.hub-prompts .hero,body.hub.hub-path .hero{
+  background:linear-gradient(140deg,#EEE9FF 0%,#E2DAFA 45%,#D9D2F7 100%)!important;
+  border:1px solid rgba(255,255,255,.95)!important;box-shadow:var(--h-shadow)!important;isolation:isolate}
+body.hub .hero.glass::after,body.hub.hub-prompts .hero::after,body.hub.hub-path .hero::after{
+  width:460px;height:460px;right:-110px;top:-210px;z-index:-1;
+  background:radial-gradient(circle,rgba(255,255,255,.7) 0%,rgba(255,255,255,0) 68%)}
+body.hub .hero.glass::before,body.hub.hub-prompts .hero::before,body.hub.hub-path .hero::before{
+  content:"";position:absolute;z-index:-1;pointer-events:none;border-radius:50%;
+  width:300px;height:300px;right:16%;bottom:-190px;
+  background:radial-gradient(circle,rgba(203,225,242,.95) 0%,rgba(246,210,200,.55) 45%,transparent 70%);filter:blur(18px)}
+
+/* footer social pills: a touch of depth */
+body.hub .social-pill,body.hub .by a{box-shadow:0 12px 22px -14px rgba(40,50,40,.55),inset 0 1px 0 rgba(255,255,255,.8)}
+
+/* ================= HOME ================= */
+.hub-home .glass:not(.hero){background:var(--h-glass);border:1px solid var(--h-edge);box-shadow:var(--h-shadow);-webkit-backdrop-filter:blur(22px) saturate(160%);backdrop-filter:blur(22px) saturate(160%)}
+.hub-home .card{isolation:isolate}
+.hub-home .card:hover{box-shadow:var(--h-shadow-hover)}
+.hub-home .card.path{background:linear-gradient(155deg,#F1F6EE 0%,#DCE8D8 100%)}
+.hub-home .card.path .chips li:nth-child(1){background:var(--h-lav)}
+.hub-home .card.path .chips li:nth-child(2){background:var(--h-sky)}
+.hub-home .card.path .chips li:nth-child(3){background:var(--h-coral)}
+.hub-home .card.path .chips li:nth-child(4){background:#fff}
+.hub-home .card.path .chips li:nth-child(5){background:var(--h-lime2)}
+.hub-home .card.talks{background:linear-gradient(160deg,#232323 0%,#121212 100%);border-color:#121212;box-shadow:0 34px 60px -30px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.12)}
+/* dotted texture, like the dark promo tile in the template */
+.hub-home .card.talks::after{content:"";position:absolute;right:-10px;bottom:-10px;width:62%;height:70%;z-index:-1;pointer-events:none;
+  background:radial-gradient(circle,rgba(255,255,255,.16) 1.3px,transparent 1.6px) 0 0/13px 13px;
+  -webkit-mask-image:radial-gradient(circle at 100% 100%,#000 0%,transparent 70%);mask-image:radial-gradient(circle at 100% 100%,#000 0%,transparent 70%)}
+.hub-home .card.prompts{background:linear-gradient(155deg,#FDEFEA 0%,#F6D4CA 100%)}
+/* mini widgets that fill the empty space in the cards */
+.hub-home .wave{flex:none;height:54px;display:flex;align-items:flex-end;gap:5px;padding-top:6px;overflow:hidden}
+.hub-home .wave span{flex:1;min-width:0;border-radius:999px;background:rgba(255,255,255,.16);height:var(--h)}
+.hub-home .wave span.on{background:var(--h-lime)}
+.hub-home .mstack{flex:1 1 0;min-height:0;display:flex;flex-direction:column;gap:8px;overflow:hidden;padding-top:4px;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+.hub-home .mstack span{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.72);border:1px solid rgba(255,255,255,.95);border-radius:16px;padding:9px 12px;font-size:13px;font-weight:600;box-shadow:0 10px 20px -16px rgba(90,40,30,.5);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:none;align-self:flex-start;max-width:100%;font-size:12.5px}
+.hub-home .mstack span:nth-child(2){margin-left:18px;max-width:calc(100% - 18px)}
+.hub-home .mstack span:nth-child(3){margin-left:36px;max-width:calc(100% - 36px)}
+.hub-home .mstack svg{flex:none;width:14px;height:14px;opacity:.55}
+@media (min-width:900px) and (max-height:720px){.hub-home .wave,.hub-home .mstack{display:none}}
+@media (max-width:899px){.hub-home .wave{flex:none;height:60px}.hub-home .mstack{flex:none}}
+
+/* ================= TALKS ================= */
+.hub-talks .card,.hub-talks .join{background:var(--h-glass);border:1px solid var(--h-edge);box-shadow:var(--h-shadow);-webkit-backdrop-filter:blur(22px) saturate(160%);backdrop-filter:blur(22px) saturate(160%)}
+.hub-talks .talk.pick{background:linear-gradient(160deg,#F2F9C2 0%,rgba(255,255,255,.7) 70%)}
+.hub-talks .talk.sky{background:linear-gradient(160deg,var(--h-sky) 0%,rgba(255,255,255,.7) 70%)}
+.hub-talks .talks.tl .talk:hover{box-shadow:var(--h-shadow-hover)}
+.hub-talks .talks.tl::before{background:linear-gradient(rgba(20,20,20,.85) 0%,rgba(20,20,20,.85) 85%,rgba(20,20,20,0) 100%)}
+.hub-talks .talks.tl .talk::after{box-shadow:0 0 0 6px rgba(228,242,122,.35)}
+.hub-talks .getlist{background:linear-gradient(150deg,#EAF59A 0%,#F5FAD0 100%);border:1px solid var(--h-edge)}
+.hub-talks .course{border:1px solid var(--h-edge)!important;box-shadow:var(--h-shadow)!important}
+
+/* ================= PROMPTS ================= */
+.hub-prompts .card,.hub-prompts .mini{border:1px solid var(--h-edge);box-shadow:var(--h-shadow)}
+.hub-prompts .mini{background:var(--h-glass);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+.hub-prompts .c1{background:linear-gradient(165deg,var(--h-sage) 0%,rgba(255,255,255,.8) 70%)}
+.hub-prompts .c2{background:linear-gradient(165deg,var(--h-sky) 0%,rgba(255,255,255,.8) 70%)}
+.hub-prompts .c3{background:linear-gradient(165deg,var(--h-coral) 0%,rgba(255,255,255,.8) 70%)}
+.hub-prompts .card{transition:transform .15s,box-shadow .15s}
+.hub-prompts .card:hover{transform:translateY(-3px);box-shadow:var(--h-shadow-hover)}
+/* "What you get": a color bento, one tile per color */
+.hub-prompts .get{position:relative;overflow:hidden;border:1px solid var(--h-edge);box-shadow:var(--h-shadow);min-height:190px;display:flex;flex-direction:column}
+.hub-prompts .get .n{margin-bottom:auto}
+.hub-prompts .get:nth-child(1){background:linear-gradient(155deg,#EEF4EA 0%,var(--h-sage) 100%)}
+.hub-prompts .get:nth-child(2){background:linear-gradient(155deg,#F5F2FF 0%,var(--h-lav) 100%)}
+.hub-prompts .get:nth-child(3){background:linear-gradient(155deg,#F1F8FD 0%,var(--h-sky) 100%)}
+.hub-prompts .get:nth-child(4){background:linear-gradient(160deg,#242424 0%,#121212 100%);color:#fff;border-color:#121212}
+.hub-prompts .get:nth-child(4) p{color:rgba(255,255,255,.7)}
+.hub-prompts .get:nth-child(4)::after{content:"";position:absolute;right:-6px;bottom:-6px;width:70%;height:70%;pointer-events:none;
+  background:radial-gradient(circle,rgba(255,255,255,.16) 1.3px,transparent 1.6px) 0 0/13px 13px;
+  -webkit-mask-image:radial-gradient(circle at 100% 100%,#000 0%,transparent 70%);mask-image:radial-gradient(circle at 100% 100%,#000 0%,transparent 70%)}
+.hub-prompts .getlist{background:linear-gradient(150deg,#EAF59A 0%,#F5FAD0 100%);border:1px solid var(--h-edge)}
+
+/* ================= PATHWAY ================= */
+.hub-path .bg{background:transparent!important}
+.hub-path .bg i{display:none!important}
+.hub-path .glass:not(.hero):not(.prov),.hub-path .sec,.hub-path .lh{box-shadow:var(--h-shadow)!important}
+.hub-path .tcard{border:1px solid var(--h-edge)!important;box-shadow:var(--h-shadow)!important}
+/* track and step cards: each keeps its own soft color, like the color tiles in the template */
+.hub-path .swipe .sc:not(.dark){background:linear-gradient(160deg,color-mix(in srgb,var(--c) 70%,#fff) 0%,rgba(255,255,255,.66) 75%)!important;border:1px solid var(--h-edge)!important;box-shadow:var(--h-shadow)!important}
+.hub-path .swipe .sc.dark,.hub-path #cards .sc.on{background:linear-gradient(160deg,#242424 0%,#121212 100%)!important;box-shadow:0 34px 60px -30px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.12)!important}
+.hub-path .swipe .sc:not(.on){opacity:.82}
+.hub-path .swipe .sc .plate{box-shadow:inset 0 1px 0 rgba(255,255,255,.8),0 10px 20px -12px rgba(0,0,0,.3)!important}
+.hub-path .prov{box-shadow:0 18px 34px -18px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.12)}
+/* home icon at the start of the menu */
+body.hub .nav a.hm,body.hub .hubnav a.hm{display:inline-flex;align-items:center;justify-content:center;padding:9px 12px}
+body.hub .nav a.hm svg,body.hub .hubnav a.hm svg{display:block}
+.hub-path #cards .sc.on{border-color:#121212!important}
+.hub-path .swipe .stepc:not(.done),.hub-path .secs .sec{background:linear-gradient(165deg,color-mix(in srgb,var(--c,#E2DAFA) 55%,#fff) 0%,rgba(255,255,255,.7) 60%)!important;border:1px solid var(--h-edge)!important;box-shadow:var(--h-shadow)!important}
+.hub-path .swipe .stepc:not(.on),.hub-path .secs .sec:not(.on){opacity:.8}
+.hub-path .lh{background:linear-gradient(140deg,#EEE9FF 0%,#E2DAFA 50%,#D9D2F7 100%)!important;box-shadow:var(--h-shadow)!important}
+@media (max-width:600px){
+  body.hub .nav a.hm,body.hub .hubnav a.hm{padding:8px 10px}
+  .hub-talks .top .pill.dark{display:none}
+  .hub-path .topr .fb{font-size:0;gap:0;padding:10px 12px}
+  .hub-path .topr .fb svg{width:16px;height:16px}
+}
