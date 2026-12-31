@@ -70,6 +70,12 @@ h1,h2,h3{margin:0;letter-spacing:-.02em}
 @media (max-width:900px){.card.feat{padding:22px}}
 .card.feat h3{font-size:clamp(24px,3vw,32px);font-weight:600;line-height:1.15}
 .feat .sub{margin:0;font-size:16px;color:var(--text);max-width:52ch}
+.pastwrap{margin-top:16px;border-radius:24px;padding:20px 24px;background:rgba(255,255,255,.6);border:1px solid rgba(255,255,255,.85);box-shadow:var(--shadow)}
+.pastwrap h3{font-size:16px;font-weight:600;margin:0 0 10px}
+.past{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.past li{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;border-radius:16px;padding:12px 14px;font-size:15px;font-weight:600}
+.past li a{display:inline-flex;align-items:center;gap:6px;flex:none;font-size:13px;font-weight:600;color:var(--muted);text-decoration:none}
+.past li a:hover{color:var(--ink)}
 .whochips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 .whochips li{background:#fff;border-radius:999px;padding:6px 13px;font-size:13px;font-weight:600}
 .peek{position:relative;background:rgba(255,255,255,.88);border-radius:20px;padding:18px 18px 76px;overflow:hidden}
@@ -168,6 +174,13 @@ h1,h2,h3{margin:0;letter-spacing:-.02em}
       <a class="unlock" href="#signup"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Sign up to get the full prompt</a>
     </div>
   </section>
+  <!-- Past prompts: when a new prompt replaces this week's card, move the old prompt's name here as
+       <li><span>Prompt name</span><a href="#signup">lock icon Sign up</a></li>  (names only, newest first).
+       The row stays hidden while the list is empty. -->
+  <section class="pastwrap" id="past" hidden>
+    <h3>Past prompts</h3>
+    <ul class="past"></ul>
+  </section>
 
 
   <section class="getlist">
@@ -186,6 +199,7 @@ h1,h2,h3{margin:0;letter-spacing:-.02em}
 <script>
 // Signup form address (ends in /exec)
 var PROMPTS = { scriptUrl: "https://script.google.com/macros/s/AKfycbyssHpj3iEJb2MlD5LpcUKXwCSk-OL37Vc_LNc7c4IPAgS1aB37AaYeFXyfJc23Pd1bDA/exec" };
+(function(){var w=document.getElementById('past');if(w&&w.querySelector('.past li'))w.hidden=false;})();
 (function(){
   var f=document.getElementById('signup'),m=document.getElementById('signup-msg');
   function say(t,bad){m.hidden=false;m.textContent=t;m.style.color=bad?'#a12':'';}
