@@ -93,6 +93,18 @@ Useful AI prompts for everyday work, sent to your inbox every week.
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
+## Everyday AI Playbooks
+
+Three free playbooks to read online or download as a PDF.
+
+- **[25 Practical Ways to Use AI](https://wei-wei-hu.github.io/everyday-ai-playbook/prompts/).** Copy-ready prompts for work and everyday life.
+- **[12 Practical AI Agents](https://wei-wei-hu.github.io/everyday-ai-playbook/agents/).** Hand recurring work to an AI agent, with setup steps.
+- **[Build with AI](https://wei-wei-hu.github.io/everyday-ai-playbook/build/).** Plan, build and ship with an AI coding agent.
+
+[Open the playbooks →](https://wei-wei-hu.github.io/everyday-ai-playbook/)
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
 ## AI Learning Pathway
 
 A free, step-by-step course for learning AI and AI agents, built only from official OpenAI and Anthropic resources.
