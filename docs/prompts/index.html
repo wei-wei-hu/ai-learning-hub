@@ -66,6 +66,23 @@ h1,h2,h3{margin:0;letter-spacing:-.02em}
 .sec h2{font-weight:300;font-size:clamp(30px,4.5vw,44px);line-height:1.1}
 .sec h2 em{font-family:var(--serif);font-style:italic;font-weight:400}
 .sec p{margin:0;color:var(--muted);font-size:15px}
+.card.feat{display:grid;grid-template-columns:1.25fr .75fr;gap:22px;padding:30px}
+@media (max-width:900px){.card.feat{grid-template-columns:1fr;padding:22px}}
+.feat-main{display:flex;flex-direction:column;gap:12px;min-width:0}
+.card.feat h3{font-size:clamp(24px,3vw,32px);font-weight:600;line-height:1.15}
+.feat .sub{margin:0;font-size:16px;color:var(--text);max-width:52ch}
+.peek{position:relative;background:rgba(255,255,255,.88);border-radius:20px;padding:18px 18px 74px;overflow:hidden}
+.peek p{margin:0 0 10px;font-size:15px;line-height:1.6}
+.peek .fade{display:flex;flex-direction:column;gap:10px;margin-top:4px;-webkit-mask-image:linear-gradient(#000,transparent);mask-image:linear-gradient(#000,transparent)}
+.peek .fade span{height:11px;border-radius:6px;background:rgba(21,21,21,.13);filter:blur(1.5px)}
+.peek .fade span.s{width:60%}
+.peek p:nth-of-type(2){-webkit-mask-image:linear-gradient(#000 40%,rgba(0,0,0,.35));mask-image:linear-gradient(#000 40%,rgba(0,0,0,.35))}
+.who{background:rgba(255,255,255,.7);border-radius:22px;padding:20px 22px}
+.who b{display:block;font-size:16px;margin-bottom:10px}
+.who ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.who li{font-size:14px;line-height:1.5;color:var(--text);padding-left:16px;position:relative}
+.who li::before{content:"";position:absolute;left:0;top:8px;width:7px;height:7px;border-radius:50%;background:var(--sage-ink)}
+.who strong{color:var(--ink);font-weight:600}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 @media (max-width:900px){.grid{grid-template-columns:1fr}}
 .card{border-radius:28px;padding:24px;box-shadow:var(--shadow);border:1.5px solid rgba(255,255,255,.9);display:flex;flex-direction:column;gap:12px;min-width:0}
@@ -148,26 +165,30 @@ h1,h2,h3{margin:0;letter-spacing:-.02em}
     </div>
   </header>
 
-  <div class="sec"><h2>A look at this week's <em>prompts</em></h2><p>Subscribe to see the full prompts.</p></div>
-  <section class="grid">
-    <article class="card c1">
-      <span class="tag">Meetings</span>
-      <h3>Turn meeting notes into next steps</h3>
-      <p class="use">Use it right after a meeting to send a clear follow-up.</p>
-      <div class="locked" aria-label="Prompt unlocks when you subscribe"><span></span><span></span><span></span><span class="s"></span><a class="unlock" href="#signup"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Subscribe to see the prompt</a></div>
-    </article>
-    <article class="card c2">
-      <span class="tag">Writing</span>
-      <h3>Get honest feedback on a draft</h3>
-      <p class="use">Use it before you send an important email, memo or post.</p>
-      <div class="locked" aria-label="Prompt unlocks when you subscribe"><span></span><span></span><span></span><span class="s"></span><a class="unlock" href="#signup"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Subscribe to see the prompt</a></div>
-    </article>
-    <article class="card c3">
-      <span class="tag">Decisions</span>
-      <h3>Think through a decision</h3>
-      <p class="use">Use it when you have a few options and need to pick one.</p>
-      <div class="locked" aria-label="Prompt unlocks when you subscribe"><span></span><span></span><span></span><span class="s"></span><a class="unlock" href="#signup"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Subscribe to see the prompt</a></div>
-    </article>
+  <div class="sec"><h2>This week's <em>prompt</em></h2><p>Sign up to get the full prompt.</p></div>
+  <section class="feat card c1">
+    <div class="feat-main">
+      <span class="tag">Business strategy</span>
+      <h3>Business Model Deep Dive Prompt</h3>
+      <p class="sub">Understand how successful companies create value, make money, grow, and build competitive advantages.</p>
+      <div class="peek" aria-label="Preview of the prompt">
+        <p>Select one company you'd like to research and explain how it identified a business opportunity, created unique value, developed its business model, and achieved successful growth.</p>
+        <p>Act as an entrepreneur, venture capitalist, business strategist, and business podcast host who is exceptionally good at storytelling.</p>
+        <div class="fade" aria-hidden="true"><span></span><span></span><span></span><span class="s"></span></div>
+        <a class="unlock" href="#signup"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Sign up to get the full prompt</a>
+      </div>
+    </div>
+    <div class="who">
+      <b>Who is it for?</b>
+      <ul>
+        <li><strong>Founders and aspiring entrepreneurs</strong> who want to discover business opportunities and develop viable business models.</li>
+        <li><strong>CEOs and business leaders</strong> who want to learn from other companies' strategic decisions and competitive advantages.</li>
+        <li><strong>Business strategists and consultants</strong> who want to improve strategic thinking and cross-industry insights.</li>
+        <li><strong>Product managers</strong> who want to understand how customer value translates into business growth.</li>
+        <li><strong>Investors</strong> who want to evaluate business fundamentals, competitive barriers, and long-term viability.</li>
+        <li><strong>Curious professionals</strong> who want to develop their business acumen and entrepreneurial thinking.</li>
+      </ul>
+    </div>
   </section>
 
   <div class="sec"><h2>What you <em>get</em></h2><p>Every week. Free trial for 30 days.</p></div>
