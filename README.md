@@ -54,7 +54,7 @@ Free AI talks, keynotes and webinars, picked and checked each week.
 Useful AI prompts for everyday work, sent to your inbox every week.
 
 - Ready to copy and paste
-- Made for real work
+- Made for your work
 - Tips on how to use each one
 - For professionals, managers and leaders
 
@@ -85,7 +85,7 @@ A weekly list of free AI talks, keynotes, webinars and livestreams from leading 
 Useful AI prompts for everyday work, sent to your inbox every week.
 
 - **Ready to use.** Copy, fill in a few details, and paste into ChatGPT, Claude or another assistant.
-- **Made for real work.** Emails, meetings, reports, plans and decisions.
+- **Made for your work.** Emails, meetings, reports, plans and decisions.
 - **How to use them.** Short notes on what to fill in and when each prompt helps.
 - **In your inbox.** New prompts by email every week.
 
