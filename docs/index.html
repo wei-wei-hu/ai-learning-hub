@@ -103,6 +103,39 @@ footer a{text-decoration:underline;text-underline-offset:3px}
 </style>
 <link rel="stylesheet" href="assets/hub.css?v=1">
 <style>
+/* top-right icons + hero sign-up */
+.soc{display:flex;gap:8px}
+.soc a{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:#141414;border:1px solid rgba(255,255,255,.95);box-shadow:0 10px 20px -14px rgba(40,50,40,.6),inset 0 1px 0 rgba(255,255,255,.8);transition:transform .15s,box-shadow .15s}
+.soc a:nth-child(1){background:#CFE3C9}.soc a:nth-child(2){background:#CFE4F5}.soc a:nth-child(3){background:#F4F1FF}.soc a:nth-child(4){background:#F7D4CC}
+.soc a:hover{transform:translateY(-3px);box-shadow:0 16px 26px -14px rgba(40,50,40,.7)}
+.soc svg{width:17px;height:17px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.join{position:relative;z-index:1;margin-top:20px}
+.jt{font-size:14.5px;margin-bottom:10px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.jt b{font-weight:600}
+.jt span{background:#fff;border-radius:999px;padding:4px 12px;font-size:12.5px;font-weight:600;border:1px solid rgba(20,20,20,.12)}
+.hsign{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.lists{display:flex;gap:8px}
+.lists label{cursor:pointer}
+.lists input{position:absolute;opacity:0;pointer-events:none}
+.lists span{display:inline-flex;align-items:center;gap:7px;height:44px;padding:0 16px;border-radius:999px;font-size:13.5px;font-weight:600;background:rgba(255,255,255,.55);border:1.5px solid rgba(20,20,20,.14);color:rgba(20,20,20,.55);transition:all .15s}
+.lists span::before{content:"";width:16px;height:16px;border-radius:50%;border:1.5px solid currentColor;box-sizing:border-box}
+.lists input:checked+span{background:#fff;border-color:#141414;color:#141414}
+.lists input:checked+span::before{background:#141414 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23DDF26B' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/11px no-repeat;border-color:#141414}
+.lists input:focus-visible+span{box-shadow:0 0 0 3px var(--lime)}
+.field{flex:1 1 320px;max-width:520px;display:flex;gap:6px;background:#fff;border:1.5px solid #141414;border-radius:999px;padding:4px}
+.field:focus-within{box-shadow:0 0 0 3px var(--lime)}
+.field input{flex:1;min-width:0;border:0;background:transparent;font:inherit;font-size:16px;padding:0 14px;outline:none}
+.field button{display:inline-flex;align-items:center;gap:10px;border:0;cursor:pointer;background:#141414;color:#fff;border-radius:999px;padding:5px 5px 5px 18px;font:inherit;font-size:14px;font-weight:600;white-space:nowrap}
+.field button i{width:28px;height:28px;border-radius:50%;background:var(--lime);color:#141414;display:grid;place-items:center;font-style:normal}
+.field button:disabled{opacity:.6}
+#signup-msg{margin:8px 4px 0;font-size:14px;font-weight:600}
+.join.done .hsign{display:none}
+@media (min-width:900px) and (max-height:960px){.hub-home .wave{display:none}}
+@media (min-width:900px) and (max-height:880px){.join{margin-top:12px}.jt{margin-bottom:8px}}
+@media (min-width:900px) and (max-height:800px){h1{font-size:clamp(34px,4vw,50px)}.hero{padding:18px 32px 18px}.join{margin-top:10px}.jt{margin-bottom:6px;font-size:13.5px}.lists span{height:40px}.field input{font-size:15px}.btp img{width:120px}.books .bh .tag{display:none}.books{padding:8px}.bk{padding:8px 46px 8px 14px}.card{padding:18px 22px;gap:8px}.card h2{font-size:26px}}
+@media (max-width:899px){.soc a{width:36px;height:36px}.lists{width:100%}.lists label{flex:1}.lists span{width:100%;justify-content:center}.field{max-width:none}}
+@media (max-width:600px){.top{flex-wrap:wrap}.soc{gap:6px}.field{flex:1 1 100%;min-width:0}.field input{padding:0 10px}}
 /* free playbooks band */
 .books{flex:none;display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr));gap:10px;align-items:stretch;padding:10px;border-radius:26px}
 .books .bh{display:flex;flex-direction:column;justify-content:center;gap:5px;padding:2px 10px 2px 12px}
@@ -131,7 +164,7 @@ footer a{text-decoration:underline;text-underline-offset:3px}
 <div class="page">
   <div class="top">
     <nav class="nav" aria-label="Main"><a class="hm on" href="./" title="AI Learning Hub home" aria-label="Hub home"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg></a><a href="talks/"><span class="lg">Upcoming AI </span>Talks</a><a href="prompts/"><span class="lg">AI </span>Prompts</a><a href="pathway/"><span class="lg">AI Learning </span>Pathway</a></nav>
-    <span class="date">Updated every week</span>
+    <div class="soc"><a href="https://www.linkedin.com/in/weiweihu/" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a><a href="https://github.com/wei-wei-hu/ai-learning-hub" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a><a href="https://weiweihu.carrd.co/" target="_blank" rel="noopener" title="Website" aria-label="Website"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></a><a href="https://behindprompt.substack.com/" target="_blank" rel="noopener" title="Newsletter" aria-label="Newsletter"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></a></div>
   </div>
 
   <header class="hero glass">
@@ -139,7 +172,15 @@ footer a{text-decoration:underline;text-underline-offset:3px}
     <span class="kick">Free AI learning</span>
     <h1>AI Learning <em>Hub</em></h1>
     <p class="lede">Learn AI and agents. Find practical AI prompts and the best AI talks every week.</p>
-    <div class="by"><span>Created by Weiwei Hu</span><a href="https://www.linkedin.com/in/weiweihu/" target="_blank" rel="noopener"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>LinkedIn<span class="ar" aria-hidden="true">↗</span></a><a href="https://github.com/wei-wei-hu/ai-learning-hub" target="_blank" rel="noopener"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>GitHub<span class="ar" aria-hidden="true">↗</span></a><a href="https://weiweihu.carrd.co/" target="_blank" rel="noopener"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>Website<span class="ar" aria-hidden="true">↗</span></a><a href="https://behindprompt.substack.com/" target="_blank" rel="noopener"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>Newsletter<span class="ar" aria-hidden="true">↗</span></a></div>
+    <div class="join" id="join">
+      <p class="jt"><b>Get the best AI talks and practical AI prompts in your inbox every week.</b> <span>Free trial for 30 days</span></p>
+      <form class="hsign" id="signup" novalidate>
+        <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+        <div class="lists" role="group" aria-label="Choose what to get"><label><input type="checkbox" name="talks" checked><span>AI Talks</span></label><label><input type="checkbox" name="prompts" checked><span>AI Prompts</span></label></div>
+        <div class="field"><label for="email" class="sr">Your email</label><input id="email" type="email" name="email" placeholder="you@work.com" autocomplete="email" required><button type="submit">Sign up <i aria-hidden="true">›</i></button></div>
+      </form>
+      <p id="signup-msg" role="status" aria-live="polite" hidden></p>
+    </div>
   </header>
 
   <section class="cards">
@@ -183,5 +224,30 @@ footer a{text-decoration:underline;text-underline-offset:3px}
     <span>Created by <a href="https://weiweihu.carrd.co/" target="_blank" rel="noopener">Weiwei Hu</a> · © 2026 Weiwei Hu. All rights reserved. · Independent guide, not affiliated with OpenAI, Anthropic or the event hosts · <a href="https://forms.gle/9DdkzDKoyQURQJJZ9" target="_blank" rel="noopener">Give feedback</a>.</span>
   </footer>
 </div>
+<script>
+var HUB = { scriptUrl: "https://script.google.com/macros/s/AKfycbyssHpj3iEJb2MlD5LpcUKXwCSk-OL37Vc_LNc7c4IPAgS1aB37AaYeFXyfJc23Pd1bDA/exec" };
+(function(){
+  var f=document.getElementById('signup'),m=document.getElementById('signup-msg'),J=document.getElementById('join');
+  function say(t,bad){m.hidden=false;m.textContent=t;m.style.color=bad?'#a12':'';}
+  function post(body){return fetch(HUB.scriptUrl,{method:'POST',headers:{'content-type':'text/plain;charset=utf-8'},body:JSON.stringify(body)}).then(function(r){return r.json().catch(function(){return {ok:false};});});}
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=f.email.value.trim(),b=f.querySelector('button'),T=f.talks.checked,P=f.prompts.checked;
+    if(!T&&!P){say('Pick AI Talks, AI Prompts or both.',true);return;}
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){say('Please enter a valid email.',true);return;}
+    b.disabled=true;say('Adding you…');
+    var base={action:'subscribe',email:email,website:f.website.value,source:'hub home'},jobs=[];
+    if(T)jobs.push(post(base));
+    if(P)jobs.push(post(Object.assign({},base,{list:'prompts'})));
+    Promise.all(jobs).then(function(rs){
+      var bad=rs.filter(function(j){return !j.ok;});
+      if(bad.length===rs.length){say(bad[0].error||'Something went wrong. Please try again.',true);return;}
+      var ended=rs.some(function(j){return j.status==='ended';}),fresh=rs.some(function(j){return j.status==='new';});
+      J.classList.add('done');
+      say(ended?"Your free trial has ended. We've emailed you a link to subscribe.":fresh?"You're in. Your 30-day free trial starts today. Watch your inbox this week.":"You're already subscribed.");
+    }).catch(function(){say('Something went wrong. Please try again.',true);}).then(function(){b.disabled=false;});
+  });
+})();
+</script>
 </body>
 </html>
