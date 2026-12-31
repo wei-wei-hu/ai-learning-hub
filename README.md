@@ -38,7 +38,7 @@ Learn AI and AI agents step by step with official OpenAI and Anthropic courses a
 
 ### [Upcoming AI Talks →](https://wei-wei-hu.github.io/ai-learning-hub/talks/)
 
-Free AI talks, keynotes and webinars, picked and checked each week.
+AI talks, keynotes and webinars, picked and checked each week.
 
 - A fresh list every week
 - Top picks marked
