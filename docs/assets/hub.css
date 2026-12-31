@@ -15,15 +15,15 @@
 }
 
 /* ---------- ambient background: soft color light + thin arcs ---------- */
-html{background:linear-gradient(160deg,#E4EAE1 0%,#D9E0D8 50%,#E3E2E9 100%) fixed;background-color:#DDE3DA}
+html{background:linear-gradient(160deg,#F7F8F5 0%,#F1F3EF 50%,#F5F4F9 100%) fixed;background-color:#F4F5F2}
 body.hub{background:transparent!important;position:relative}
 body.hub::before{content:"";position:fixed;inset:-10vmax;z-index:-2;pointer-events:none;
   background:
-    radial-gradient(32vmax 32vmax at 8% 6%,rgba(226,218,250,.95),transparent 70%),
-    radial-gradient(30vmax 30vmax at 96% 18%,rgba(203,225,242,.9),transparent 70%),
-    radial-gradient(28vmax 28vmax at 86% 96%,rgba(246,210,200,.8),transparent 70%),
-    radial-gradient(26vmax 26vmax at 6% 92%,rgba(228,242,122,.38),transparent 70%),
-    radial-gradient(24vmax 24vmax at 50% 50%,rgba(234,241,230,.7),transparent 70%);
+    radial-gradient(32vmax 32vmax at 8% 6%,rgba(226,218,250,.7),transparent 70%),
+    radial-gradient(30vmax 30vmax at 96% 18%,rgba(203,225,242,.6),transparent 70%),
+    radial-gradient(28vmax 28vmax at 86% 96%,rgba(246,210,200,.55),transparent 70%),
+    radial-gradient(26vmax 26vmax at 6% 92%,rgba(228,242,122,.25),transparent 70%),
+    radial-gradient(24vmax 24vmax at 50% 50%,rgba(255,255,255,.6),transparent 70%);
   filter:blur(10px)}
 body.hub::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.75;
   background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 900' preserveAspectRatio='none'%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='1.4'%3E%3Cpath d='M330 -20C300 160 250 240 120 330'/%3E%3Cpath d='M-20 360C280 300 520 340 760 520S1180 760 1460 700'/%3E%3Cpath d='M1100 920C1160 760 1300 680 1460 660'/%3E%3C/g%3E%3C/svg%3E") center/100% 100% no-repeat}
@@ -133,3 +133,6 @@ body.hub .nav a.hm svg,body.hub .hubnav a.hm svg{display:block}
 .hub-prompts .get p{min-height:4.6em}
 .nw{white-space:nowrap}
 .hub-home .foot{padding-bottom:0!important}.hub-home .wave{height:44px}
+/* lighter page: slightly stronger card shadow so pale cards still stand out */
+:root{--h-shadow:0 30px 60px -30px rgba(40,48,64,.38),0 3px 10px -3px rgba(40,48,64,.12),inset 0 1px 0 #fff,inset 0 -14px 28px -18px rgba(255,255,255,.7)}
+body.hub::after{opacity:.9;filter:drop-shadow(0 0 0 rgba(0,0,0,0))}
