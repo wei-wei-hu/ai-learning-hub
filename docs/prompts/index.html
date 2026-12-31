@@ -125,7 +125,7 @@ h1,h2,h3{margin:0;letter-spacing:-.02em}
       <p class="lede">Useful AI prompts for everyday work, sent to your inbox every week.</p>
       <div id="join">
         <div class="join-form">
-          <p class="join-k">Get useful prompts in your inbox every week. Start your free trial for 30 days, then $10 a month.</p>
+          <p class="join-k">Free trial for 30 days</p>
           <form class="signup" id="signup" novalidate>
             <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
             <label for="email" class="sr">Your email</label>
@@ -170,7 +170,7 @@ h1,h2,h3{margin:0;letter-spacing:-.02em}
     </article>
   </section>
 
-  <div class="sec"><h2>What you <em>get</em></h2><p>Every week. Start your free trial for 30 days, then $10 a month.</p></div>
+  <div class="sec"><h2>What you <em>get</em></h2><p>Every week. Free trial for 30 days.</p></div>
   <section class="gets">
     <div class="get"><span class="n">01</span><b>Practical prompts</b><p>Prompts for the work tasks you do every week.</p></div>
     <div class="get"><span class="n">02</span><b>For your role</b><p>Prompts for professionals, managers and leaders.</p></div>
@@ -199,7 +199,7 @@ var PROMPTS = { scriptUrl: "https://script.google.com/macros/s/AKfycbyssHpj3iEJb
   function say(t,bad){m.hidden=false;m.textContent=t;m.style.color=bad?'#a12':'';}
   function done(st){
     document.querySelector('.join-form').hidden=true;document.getElementById('join-done').hidden=false;
-    if(st==='ended'){document.getElementById('join-h').textContent="Your free month has ended.";document.getElementById('join-p').textContent="We've emailed you a link to subscribe for $10 a month.";}
+    if(st==='ended'){document.getElementById('join-h').textContent="Your free month has ended.";document.getElementById('join-p').textContent="We've emailed you a link to subscribe.";}
     else if(st==='paid'||st==='free'){document.getElementById('join-h').textContent="You're already subscribed.";document.getElementById('join-p').hidden=true;}
   }
   f.addEventListener('submit',function(e){
