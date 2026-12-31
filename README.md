@@ -1,7 +1,7 @@
 <a id="top"></a>
 
 <p align="center">
-  <a href="https://wei-wei-hu.github.io/ai-learning-hub/"><img src="./docs/cover.png" alt="AI Learning Hub by Weiwei Hu: AI Learning Pathway, Upcoming AI Talks and AI Prompts." width="100%"></a>
+  <a href="https://wei-wei-hu.github.io/ai-learning-hub/"><img src="./docs/cover.png" alt="AI Learning Hub by Weiwei Hu: Upcoming AI Talks, Practical AI Prompts and AI Learning Pathway." width="100%"></a>
 </p>
 
 <h1 align="center">AI Learning Hub</h1>
