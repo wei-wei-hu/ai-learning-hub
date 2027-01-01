@@ -4,7 +4,7 @@
 
 > Handoffs, subagents and when splitting work across agents helps.
 
-**Tracks:** Engineering · **Sources:** official OpenAI and Anthropic material, verified December 2026
+**Tracks:** Engineering · **Sources:** official OpenAI and Anthropic material, verified January 2027
 
 ## In this lesson
 
@@ -28,7 +28,7 @@ Splitting work across agents can improve quality and speed, and it can also mult
 | Resource | Type | Level | What you get |
 |---|---|---|---|
 | [How we built our multi-agent research system](https://www.anthropic.com/engineering/multi-agent-research-system) | Article | Intermediate | Lessons from Claude's Research feature |
-| [Introduction to Subagents](https://anthropic.skilljar.com/) | Course | Intermediate | Use subagents to manage context and delegate |
+| [Introduction to subagents](https://academy.claude.com/courses/introduction-to-subagents) | Course | Intermediate | Use subagents to manage context and delegate |
 | [When to fold subagents into your main agent loop](https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop) | Article | Intermediate | When one agent loop beats many subagents |
 
 ## Try it

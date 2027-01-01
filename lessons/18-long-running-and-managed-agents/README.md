@@ -4,7 +4,7 @@
 
 > Run agents for hours in hosted harnesses and sandboxes.
 
-**Tracks:** Engineering · **Sources:** official OpenAI and Anthropic material, verified December 2026
+**Tracks:** Engineering · **Sources:** official OpenAI and Anthropic material, verified January 2027
 
 ## In this lesson
 
@@ -23,6 +23,7 @@ In 2026 both providers launched hosted agent runtimes: OpenAI's Agents API and A
 | [Introducing the Agents API](https://openai.com/index/introducing-the-agents-api/) | Article | Intermediate | Managed Codex harness with sandbox choices |
 | [Agents API docs](https://developers.openai.com/api/docs/guides/agents-api/overview) | Docs | Intermediate | Sessions, tools, environments and pricing |
 | [openai/symphony](https://github.com/openai/symphony) | Repo | Advanced | Run autonomous Codex agents from a Linear board |
+| [Securing persistent agents at OpenAI](https://developers.openai.com/blog/securing-persistent-agents-like-openclaw-at-openai) | Article | Advanced | Sandboxing, auto-review and identity for always-on agents |
 
 ## Learn from Anthropic
 

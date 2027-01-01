@@ -1,7 +1,7 @@
 {
  "repo": "https://github.com/wei-wei-hu/ai-learning-hub",
  "site": "https://wei-wei-hu.github.io/ai-learning-hub/pathway/",
- "verified": "December 2026",
+ "verified": "January 2027",
  "tracks": {
   "W": "AI at Work",
   "M": "Management",
@@ -52,11 +52,11 @@
    ],
    "anthropic": [
     [
-     "Anthropic Academy",
-     "https://anthropic.skilljar.com/",
+     "Claude Academy",
+     "https://academy.claude.com/courses",
      "Hub",
      "Beginner",
-     "22 free courses for workers, builders and leaders"
+     "32 free courses for workers, builders and leaders"
     ],
     [
      "Claude Platform docs",
@@ -119,22 +119,22 @@
    ],
    "anthropic": [
     [
-     "AI Fluency: Framework & Foundations",
-     "https://anthropic.skilljar.com/",
+     "AI Fluency: Framework and foundations",
+     "https://academy.claude.com/courses/ai-fluency-framework-foundations",
      "Course",
      "Beginner",
      "Work with AI effectively, efficiently, ethically and safely"
     ],
     [
-     "AI Capabilities and Limitations",
-     "https://anthropic.skilljar.com/",
+     "AI capabilities and limitations",
+     "https://academy.claude.com/courses/ai-capabilities-and-limitations",
      "Course",
      "Beginner",
      "A plain introduction to how AI works"
     ],
     [
      "Claude 101",
-     "https://anthropic.skilljar.com/",
+     "https://academy.claude.com/courses/claude-101",
      "Course",
      "Beginner",
      "Claude for everyday work"
@@ -265,21 +265,21 @@
    "anthropic": [
     [
      "Claude 101",
-     "https://anthropic.skilljar.com/",
+     "https://academy.claude.com/courses/claude-101",
      "Course",
      "Beginner",
      "Claude for everyday work and its core features"
     ],
     [
      "Introduction to Claude Cowork",
-     "https://anthropic.skilljar.com/",
+     "https://academy.claude.com/courses/introduction-to-claude-cowork",
      "Course",
      "Beginner",
      "Hand Claude multi-step work on real files and projects"
     ],
     [
      "AI Fluency for your sector",
-     "https://anthropic.skilljar.com/",
+     "https://academy.claude.com/courses",
      "Course",
      "Beginner",
      "Versions for small businesses, nonprofits, educators and creative work"
@@ -394,7 +394,7 @@
     ],
     [
      "API Builder Bootcamp",
-     "https://academy.openai.com/public/resources/api-builder-bootcamp-2026-08-19",
+     "https://academy.openai.com/public/clubs/builders-etkn1/resources/api-builder-bootcamp-2026-08-19",
      "Live/Video",
      "Intermediate",
      "Five sessions from API foundations to production"
@@ -403,17 +403,10 @@
    "anthropic": [
     [
      "Claude Platform 101",
-     "https://anthropic.skilljar.com/",
+     "https://academy.claude.com/courses/claude-platform-101",
      "Course",
      "Beginner",
-     "Building on the Claude Platform"
-    ],
-    [
-     "Building with the Claude API",
-     "https://anthropic.skilljar.com/",
-     "Course",
-     "Intermediate",
-     "The full API course"
+     "From first API call to an agent"
     ],
     [
      "Working with the Messages API",
@@ -464,6 +457,13 @@
     ]
    ],
    "anthropic": [
+    [
+     "Tool use with the Messages API",
+     "https://academy.claude.com/courses/tool-use-with-the-messages-api",
+     "Course",
+     "Intermediate",
+     "Faster, cheaper, more reliable tool calls"
+    ],
     [
      "Writing effective tools for agents",
      "https://www.anthropic.com/engineering/writing-tools-for-agents",
@@ -775,8 +775,8 @@
      "Lessons from Claude's Research feature"
     ],
     [
-     "Introduction to Subagents",
-     "https://anthropic.skilljar.com/",
+     "Introduction to subagents",
+     "https://academy.claude.com/courses/introduction-to-subagents",
      "Course",
      "Intermediate",
      "Use subagents to manage context and delegate"
@@ -850,6 +850,13 @@
      "Docs",
      "Intermediate",
      "Store and read information across conversations"
+    ],
+    [
+     "Give Claude the right context",
+     "https://academy.claude.com/courses/give-claude-the-right-context",
+     "Course",
+     "Intermediate",
+     "Files, efficient requests and longer tasks"
     ]
    ],
    "try": [
@@ -895,17 +902,17 @@
    "anthropic": [
     [
      "Introduction to Model Context Protocol",
-     "https://anthropic.skilljar.com/",
+     "https://academy.claude.com/courses/introduction-to-model-context-protocol",
      "Course",
      "Intermediate",
      "Build MCP servers and clients in Python"
     ],
     [
-     "Model Context Protocol: Advanced Topics",
-     "https://anthropic.skilljar.com/",
+     "Build an MCP server",
+     "https://academy.claude.com/courses/build-an-mcp-server",
      "Course",
-     "Advanced",
-     "Sampling, notifications, transports"
+     "Intermediate",
+     "Build, connect and host a server"
     ],
     [
      "Code execution with MCP",
@@ -988,8 +995,8 @@
    ],
    "anthropic": [
     [
-     "Introduction to Agent Skills",
-     "https://anthropic.skilljar.com/",
+     "Introduction to agent skills",
+     "https://academy.claude.com/courses/introduction-to-agent-skills",
      "Course",
      "Intermediate",
      "Build, share and troubleshoot Skills"
@@ -1074,14 +1081,14 @@
    "anthropic": [
     [
      "Claude Code 101",
-     "https://anthropic.skilljar.com/",
+     "https://academy.claude.com/courses/claude-code-101",
      "Course",
      "Beginner",
      "Claude Code in daily development"
     ],
     [
-     "Claude Code in Action",
-     "https://anthropic.skilljar.com/",
+     "Claude Code in action",
+     "https://academy.claude.com/courses/claude-code-in-action",
      "Course",
      "Intermediate",
      "Long sessions you can steer and verify"
@@ -1178,6 +1185,13 @@
      "Article",
      "Advanced",
      "Sandboxes and egress limits in Claude's products"
+    ],
+    [
+     "Containing AI agents with honeytokens",
+     "https://www.anthropic.com/research/honeytokens",
+     "Article",
+     "Advanced",
+     "Decoy secrets that stop sandbox escapes"
     ]
    ],
    "try": [
@@ -1225,6 +1239,13 @@
      "Repo",
      "Advanced",
      "Run autonomous Codex agents from a Linear board"
+    ],
+    [
+     "Securing persistent agents at OpenAI",
+     "https://developers.openai.com/blog/securing-persistent-agents-like-openclaw-at-openai",
+     "Article",
+     "Advanced",
+     "Sandboxing, auto-review and identity for always-on agents"
     ]
    ],
    "anthropic": [
@@ -1323,11 +1344,18 @@
      "Design, run and report safety evals"
     ],
     [
-     "AI Fluency for Builders",
-     "https://anthropic.skilljar.com/",
+     "Introduction to evals",
+     "https://academy.claude.com/courses/introduction-to-evals",
      "Course",
      "Intermediate",
-     "From problem to shipped solution"
+     "Build a small eval on your own data"
+    ],
+    [
+     "How six teams evaluate new models",
+     "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+     "Article",
+     "Intermediate",
+     "Four practices for testing a model upgrade"
     ]
    ],
    "try": [
@@ -1480,25 +1508,25 @@
    ],
    "anthropic": [
     [
-     "AI Fluency: Framework & Foundations",
-     "https://anthropic.skilljar.com/",
+     "AI Fluency: Framework and foundations",
+     "https://academy.claude.com/courses/ai-fluency-framework-foundations",
      "Course",
      "Beginner",
      "Collaborate with AI effectively, efficiently, ethically and safely"
     ],
     [
      "Introduction to Claude Cowork",
-     "https://anthropic.skilljar.com/",
+     "https://academy.claude.com/courses/introduction-to-claude-cowork",
      "Course",
      "Beginner",
      "Hand Claude multi-step work on real files"
     ],
     [
-     "Building agents with Skills",
-     "https://claude.com/blog/building-agents-with-skills-equipping-agents-for-specialized-work",
-     "Article",
+     "Building effective human-agent teams",
+     "https://academy.claude.com/courses/building-effective-human-agent-teams",
+     "Course",
      "Beginner",
-     "Package team know-how so agents can reuse it"
+     "Prepare your team to work with agents"
     ]
    ],
    "try": [
@@ -1565,14 +1593,14 @@
    "anthropic": [
     [
      "AI Fluency for your sector",
-     "https://anthropic.skilljar.com/",
+     "https://academy.claude.com/courses",
      "Course",
      "Beginner",
      "Nonprofits, small businesses, educators, creative work"
     ],
     [
      "Introduction to Claude Cowork",
-     "https://anthropic.skilljar.com/",
+     "https://academy.claude.com/courses/introduction-to-claude-cowork",
      "Course",
      "Beginner",
      "Multi-step work on real files"
@@ -1583,6 +1611,13 @@
      "Article",
      "Beginner",
      "What hosted agents mean for teams"
+    ],
+    [
+     "Deploying Claude Enterprise with confidence",
+     "https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence",
+     "Course",
+     "Intermediate",
+     "Five rollout decisions and a plan"
     ]
    ],
    "try": [

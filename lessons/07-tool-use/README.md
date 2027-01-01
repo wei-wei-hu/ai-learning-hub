@@ -4,7 +4,7 @@
 
 > Let models call your code, search the web and act on real systems.
 
-**Tracks:** Engineering · **Sources:** official OpenAI and Anthropic material, verified December 2026
+**Tracks:** Engineering · **Sources:** official OpenAI and Anthropic material, verified January 2027
 
 ## In this lesson
 
@@ -27,6 +27,7 @@ Tools are what turn a model from a writer into a worker. Nearly every agent fail
 
 | Resource | Type | Level | What you get |
 |---|---|---|---|
+| [Tool use with the Messages API](https://academy.claude.com/courses/tool-use-with-the-messages-api) | Course | Intermediate | Faster, cheaper, more reliable tool calls |
 | [Writing effective tools for agents](https://www.anthropic.com/engineering/writing-tools-for-agents) | Article | Intermediate | Design, test and improve tools |
 | [Features overview: tools](https://platform.claude.com/docs/en/build-with-claude/overview) | Docs | Beginner | Every built-in tool and how it is supported |
 

@@ -4,7 +4,7 @@
 
 > Work with images, speech and real-time voice.
 
-**Tracks:** Engineering · **Sources:** official OpenAI and Anthropic material, verified December 2026
+**Tracks:** Engineering · **Sources:** official OpenAI and Anthropic material, verified January 2027
 
 ## In this lesson
 

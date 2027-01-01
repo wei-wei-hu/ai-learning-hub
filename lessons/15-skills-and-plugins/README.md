@@ -4,7 +4,7 @@
 
 > Package know-how so any agent can reuse it.
 
-**Tracks:** AI at Work, Management, Engineering · **Sources:** official OpenAI and Anthropic material, verified December 2026
+**Tracks:** AI at Work, Management, Engineering · **Sources:** official OpenAI and Anthropic material, verified January 2027
 
 ## In this lesson
 
@@ -29,7 +29,7 @@ Skills capture how your team does a job, so an agent can repeat it consistently.
 
 | Resource | Type | Level | What you get |
 |---|---|---|---|
-| [Introduction to Agent Skills](https://anthropic.skilljar.com/) | Course | Intermediate | Build, share and troubleshoot Skills |
+| [Introduction to agent skills](https://academy.claude.com/courses/introduction-to-agent-skills) | Course | Intermediate | Build, share and troubleshoot Skills |
 | [Equipping agents for the real world with Agent Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills) | Article | Intermediate | How Skills work and how to write them |
 | [anthropics/skills](https://github.com/anthropics/skills) | Repo | Beginner | Official example skills |
 | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | Repo | Intermediate | Anthropic-managed plugin directory |

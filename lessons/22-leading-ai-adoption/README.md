@@ -4,7 +4,7 @@
 
 > Strategy, roadmaps and helping a whole organization use AI well.
 
-**Tracks:** AI Leadership · **Sources:** official OpenAI and Anthropic material, verified December 2026
+**Tracks:** AI Leadership · **Sources:** official OpenAI and Anthropic material, verified January 2027
 
 ## In this lesson
 
@@ -30,9 +30,10 @@ Tools are rarely the bottleneck; people, processes and priorities are. Both acad
 
 | Resource | Type | Level | What you get |
 |---|---|---|---|
-| [AI Fluency for your sector](https://anthropic.skilljar.com/) | Course | Beginner | Nonprofits, small businesses, educators, creative work |
-| [Introduction to Claude Cowork](https://anthropic.skilljar.com/) | Course | Beginner | Multi-step work on real files |
+| [AI Fluency for your sector](https://academy.claude.com/courses) | Course | Beginner | Nonprofits, small businesses, educators, creative work |
+| [Introduction to Claude Cowork](https://academy.claude.com/courses/introduction-to-claude-cowork) | Course | Beginner | Multi-step work on real files |
 | [Claude Managed Agents announcement](https://claude.com/blog/claude-managed-agents) | Article | Beginner | What hosted agents mean for teams |
+| [Deploying Claude Enterprise with confidence](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence) | Course | Intermediate | Five rollout decisions and a plan |
 
 ## Try it
 
