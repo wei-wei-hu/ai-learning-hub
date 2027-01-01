@@ -4,7 +4,7 @@
 
 > Delegate real software work and verify the results.
 
-**Tracks:** AI Leadership, Engineering · **Sources:** official OpenAI and Anthropic material, verified November 2026
+**Tracks:** AI Leadership, Engineering · **Sources:** official OpenAI and Anthropic material, verified December 2026
 
 ## In this lesson
 

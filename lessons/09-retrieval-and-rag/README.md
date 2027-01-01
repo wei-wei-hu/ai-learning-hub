@@ -4,7 +4,7 @@
 
 > Ground answers in your own documents and data.
 
-**Tracks:** Engineering · **Sources:** official OpenAI and Anthropic material, verified November 2026
+**Tracks:** Engineering · **Sources:** official OpenAI and Anthropic material, verified December 2026
 
 ## In this lesson
 

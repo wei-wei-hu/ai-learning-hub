@@ -4,7 +4,7 @@
 
 > Strategy, roadmaps and helping a whole organization use AI well.
 
-**Tracks:** AI Leadership · **Sources:** official OpenAI and Anthropic material, verified November 2026
+**Tracks:** AI Leadership · **Sources:** official OpenAI and Anthropic material, verified December 2026
 
 ## In this lesson
 

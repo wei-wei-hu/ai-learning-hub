@@ -4,7 +4,7 @@
 
 > Use ChatGPT and Claude for real work with your own files, and hand off multi-step tasks you can check.
 
-**Tracks:** AI at Work, Management, AI Leadership · **Sources:** official OpenAI and Anthropic material, verified November 2026
+**Tracks:** AI at Work, Management, AI Leadership · **Sources:** official OpenAI and Anthropic material, verified December 2026
 
 ## In this lesson
 

@@ -4,7 +4,7 @@
 
 > Redesign team workflows, set review standards and coach people as AI takes on more of the work.
 
-**Tracks:** Management · **Sources:** official OpenAI and Anthropic material, verified November 2026
+**Tracks:** Management · **Sources:** official OpenAI and Anthropic material, verified December 2026
 
 ## In this lesson
 
