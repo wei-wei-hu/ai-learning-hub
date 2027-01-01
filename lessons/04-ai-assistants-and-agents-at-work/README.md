@@ -4,7 +4,7 @@
 
 > Use ChatGPT and Claude for real work with your own files, and hand off multi-step tasks you can check.
 
-**Tracks:** AI at Work, Management, AI Leadership · **Sources:** official OpenAI and Anthropic material, verified November 2026
+**Tracks:** AI at Work, Management, AI Leadership · **Sources:** official OpenAI and Anthropic material, verified January 2027
 
 ## In this lesson
 
@@ -29,9 +29,9 @@ Most people meet AI through ChatGPT or Claude, not through code. The real value 
 
 | Resource | Type | Level | What you get |
 |---|---|---|---|
-| [Claude 101](https://anthropic.skilljar.com/) | Course | Beginner | Claude for everyday work and its core features |
-| [Introduction to Claude Cowork](https://anthropic.skilljar.com/) | Course | Beginner | Hand Claude multi-step work on real files and projects |
-| [AI Fluency for your sector](https://anthropic.skilljar.com/) | Course | Beginner | Versions for small businesses, nonprofits, educators and creative work |
+| [Claude 101](https://academy.claude.com/courses/claude-101) | Course | Beginner | Claude for everyday work and its core features |
+| [Introduction to Claude Cowork](https://academy.claude.com/courses/introduction-to-claude-cowork) | Course | Beginner | Hand Claude multi-step work on real files and projects |
+| [AI Fluency for your sector](https://academy.claude.com/courses) | Course | Beginner | Versions for small businesses, nonprofits, educators and creative work |
 
 ## Which approach should you explore?
 

@@ -4,7 +4,7 @@
 
 > Delegate real software work and verify the results.
 
-**Tracks:** AI Leadership, Engineering · **Sources:** official OpenAI and Anthropic material, verified November 2026
+**Tracks:** AI Leadership, Engineering · **Sources:** official OpenAI and Anthropic material, verified January 2027
 
 ## In this lesson
 
@@ -29,8 +29,8 @@ Coding agents are where agentic AI is most mature today. OpenAI's harness engine
 
 | Resource | Type | Level | What you get |
 |---|---|---|---|
-| [Claude Code 101](https://anthropic.skilljar.com/) | Course | Beginner | Claude Code in daily development |
-| [Claude Code in Action](https://anthropic.skilljar.com/) | Course | Intermediate | Long sessions you can steer and verify |
+| [Claude Code 101](https://academy.claude.com/courses/claude-code-101) | Course | Beginner | Claude Code in daily development |
+| [Claude Code in action](https://academy.claude.com/courses/claude-code-in-action) | Course | Intermediate | Long sessions you can steer and verify |
 | [Claude Code docs](https://code.claude.com/docs/en/overview) | Docs | Beginner | Setup, commands, settings |
 | [Claude Code: best practices for agentic coding](https://www.anthropic.com/engineering/claude-code-best-practices) | Article | Intermediate | Habits from Anthropic's engineers |
 

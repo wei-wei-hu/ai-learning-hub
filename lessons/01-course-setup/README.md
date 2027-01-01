@@ -4,7 +4,7 @@
 
 > How the course works, the five tracks, and the free accounts you need.
 
-**Tracks:** AI at Work, Management, AI Leadership, Engineering, Safety & Governance · **Sources:** official OpenAI and Anthropic material, verified November 2026
+**Tracks:** AI at Work, Management, AI Leadership, Engineering, Safety & Governance · **Sources:** official OpenAI and Anthropic material, verified January 2027
 
 ## In this lesson
 
@@ -21,14 +21,14 @@ OpenAI and Anthropic each publish courses, docs, cookbooks and research, but the
 | Resource | Type | Level | What you get |
 |---|---|---|---|
 | [OpenAI Academy](https://www.openai.com/academy) | Hub | Beginner | 14 free courses across four pathways |
-| [OpenAI developer docs](https://developers.openai.com/topics/agents) | Hub | Beginner | API, Agents SDK, Codex and Apps SDK docs |
+| [OpenAI developer docs](https://developers.openai.com/learn/agents) | Hub | Beginner | API, Agents SDK, Codex and plugin docs |
 | [OpenAI Cookbook](https://developers.openai.com/cookbook) | Hub | Beginner | Runnable notebooks by topic |
 
 ## Learn from Anthropic
 
 | Resource | Type | Level | What you get |
 |---|---|---|---|
-| [Anthropic Academy](https://anthropic.skilljar.com/) | Hub | Beginner | 22 free courses for workers, builders and leaders |
+| [Claude Academy](https://academy.claude.com/courses) | Hub | Beginner | 32 free courses for workers, builders and leaders |
 | [Claude Platform docs](https://platform.claude.com/docs/en/build-with-claude/overview) | Hub | Beginner | Every model capability and tool in one table |
 | [Claude Cookbooks](https://github.com/anthropics/claude-cookbooks) | Repo | Beginner | Notebooks for tool use, RAG, agents and more |
 

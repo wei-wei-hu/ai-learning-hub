@@ -4,7 +4,7 @@
 
 > Call models from code with the Responses API and the Messages API.
 
-**Tracks:** Engineering · **Sources:** official OpenAI and Anthropic material, verified November 2026
+**Tracks:** Engineering · **Sources:** official OpenAI and Anthropic material, verified January 2027
 
 ## In this lesson
 
@@ -22,14 +22,13 @@ Every product, agent and integration in this course sits on top of these two API
 |---|---|---|---|
 | [Responses API](https://developers.openai.com/api/docs/guides/migrate-to-responses) | Docs | Beginner | The core API for text, tools and multi-turn state |
 | [AI app development learning track](https://developers.openai.com/tracks/ai-application-development) | Track | Intermediate | Concept to production |
-| [API Builder Bootcamp](https://academy.openai.com/public/resources/api-builder-bootcamp-2026-08-19) | Live/Video | Intermediate | Five sessions from API foundations to production |
+| [API Builder Bootcamp](https://academy.openai.com/public/clubs/builders-etkn1/resources/api-builder-bootcamp-2026-08-19) | Live/Video | Intermediate | Five sessions from API foundations to production |
 
 ## Learn from Anthropic
 
 | Resource | Type | Level | What you get |
 |---|---|---|---|
-| [Claude Platform 101](https://anthropic.skilljar.com/) | Course | Beginner | Building on the Claude Platform |
-| [Building with the Claude API](https://anthropic.skilljar.com/) | Course | Intermediate | The full API course |
+| [Claude Platform 101](https://academy.claude.com/courses/claude-platform-101) | Course | Beginner | From first API call to an agent |
 | [Working with the Messages API](https://platform.claude.com/docs/en/build-with-claude/working-with-messages) | Docs | Beginner | The core API the SDKs build on |
 
 ## Try it

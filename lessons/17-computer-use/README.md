@@ -4,7 +4,7 @@
 
 > Agents that operate screens, browsers and apps.
 
-**Tracks:** Engineering, Safety & Governance · **Sources:** official OpenAI and Anthropic material, verified November 2026
+**Tracks:** Engineering, Safety & Governance · **Sources:** official OpenAI and Anthropic material, verified January 2027
 
 ## In this lesson
 
@@ -21,8 +21,9 @@ Many systems have no API, so agents need to use them the way people do. That pow
 | Resource | Type | Level | What you get |
 |---|---|---|---|
 | [Computer use guide](https://developers.openai.com/api/docs/guides/tools-computer-use) | Docs | Advanced | Operate interfaces through screenshots and actions |
-| [Computer use topic hub](https://developers.openai.com/topics/cua) | Hub | Advanced | Guides and demos |
+| [Computer use hub](https://developers.openai.com/learn/cua) | Hub | Advanced | Guides and demos |
 | [Hardening ChatGPT Atlas against prompt injection](https://openai.com/index/hardening-atlas-against-prompt-injection) | Article | Intermediate | Finding and fixing attacks on browser agents |
+| [Inside the Codex sandbox](https://openai.com/index/inside-the-codex-sandbox/) | Article | Advanced | How Codex limits files and network on your machine |
 
 ## Learn from Anthropic
 
@@ -30,6 +31,8 @@ Many systems have no API, so agents need to use them the way people do. That pow
 |---|---|---|---|
 | [Computer use tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool) | Docs | Advanced | Screenshots, mouse and keyboard control |
 | [Beyond permission prompts](https://www.anthropic.com/engineering/claude-code-sandboxing) | Article | Intermediate | Sandboxing for safer autonomy |
+| [How we contain Claude across products](https://www.anthropic.com/research/how-we-contain-claude) | Article | Advanced | Sandboxes and egress limits in Claude's products |
+| [Containing AI agents with honeytokens](https://www.anthropic.com/research/honeytokens) | Article | Advanced | Decoy secrets that stop sandbox escapes |
 
 ## Try it
 

@@ -4,7 +4,7 @@
 
 > How language models work, what they do well, and where they fail.
 
-**Tracks:** AI at Work, Management, AI Leadership, Engineering, Safety & Governance · **Sources:** official OpenAI and Anthropic material, verified November 2026
+**Tracks:** AI at Work, Management, AI Leadership, Engineering, Safety & Governance · **Sources:** official OpenAI and Anthropic material, verified January 2027
 
 ## In this lesson
 
@@ -27,9 +27,9 @@ Every later lesson assumes you know what a model can and cannot do. Leaders need
 
 | Resource | Type | Level | What you get |
 |---|---|---|---|
-| [AI Fluency: Framework & Foundations](https://anthropic.skilljar.com/) | Course | Beginner | Work with AI effectively, efficiently, ethically and safely |
-| [AI Capabilities and Limitations](https://anthropic.skilljar.com/) | Course | Beginner | A plain introduction to how AI works |
-| [Claude 101](https://anthropic.skilljar.com/) | Course | Beginner | Claude for everyday work |
+| [AI Fluency: Framework and foundations](https://academy.claude.com/courses/ai-fluency-framework-foundations) | Course | Beginner | Work with AI effectively, efficiently, ethically and safely |
+| [AI capabilities and limitations](https://academy.claude.com/courses/ai-capabilities-and-limitations) | Course | Beginner | A plain introduction to how AI works |
+| [Claude 101](https://academy.claude.com/courses/claude-101) | Course | Beginner | Claude for everyday work |
 
 ## Try it
 

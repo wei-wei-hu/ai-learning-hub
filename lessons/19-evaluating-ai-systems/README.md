@@ -4,7 +4,7 @@
 
 > Prove quality with evals before and after you ship.
 
-**Tracks:** Management, AI Leadership, Engineering, Safety & Governance · **Sources:** official OpenAI and Anthropic material, verified November 2026
+**Tracks:** Management, AI Leadership, Engineering, Safety & Governance · **Sources:** official OpenAI and Anthropic material, verified January 2027
 
 ## In this lesson
 
@@ -29,7 +29,9 @@ Without evals, every change to a prompt or model is a guess. Evals turn quality 
 | Resource | Type | Level | What you get |
 |---|---|---|---|
 | [Demystifying evals for AI agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) | Article | Intermediate | Rigorous evals for multi-turn agents |
-| [AI Fluency for Builders](https://anthropic.skilljar.com/) | Course | Intermediate | From problem to shipped solution |
+| [Building strong safety evaluations](https://www.anthropic.com/research/building-strong-safety-evaluations) | Article | Advanced | Design, run and report safety evals |
+| [Introduction to evals](https://academy.claude.com/courses/introduction-to-evals) | Course | Intermediate | Build a small eval on your own data |
+| [How six teams evaluate new models](https://claude.com/resources/articles/how-teams-evaluate-new-models) | Article | Intermediate | Four practices for testing a model upgrade |
 
 ## Which approach should you explore?
 

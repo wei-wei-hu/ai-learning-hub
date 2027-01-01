@@ -1,7 +1,7 @@
 {
  "repo": "https://github.com/wei-wei-hu/ai-learning-hub",
  "site": "https://wei-wei-hu.github.io/ai-learning-hub/pathway/",
- "verified": "November 2026",
+ "verified": "January 2027",
  "tracks": {
   "W": "AI at Work",
   "M": "Management",
@@ -37,10 +37,10 @@
     ],
     [
      "OpenAI developer docs",
-     "https://developers.openai.com/topics/agents",
+     "https://developers.openai.com/learn/agents",
      "Hub",
      "Beginner",
-     "API, Agents SDK, Codex and Apps SDK docs"
+     "API, Agents SDK, Codex and plugin docs"
     ],
     [
      "OpenAI Cookbook",
@@ -52,11 +52,11 @@
    ],
    "anthropic": [
     [
-     "Anthropic Academy",
-     "https://anthropic.skilljar.com/",
+     "Claude Academy",
+     "https://academy.claude.com/courses",
      "Hub",
      "Beginner",
-     "22 free courses for workers, builders and leaders"
+     "32 free courses for workers, builders and leaders"
     ],
     [
      "Claude Platform docs",
@@ -119,22 +119,22 @@
    ],
    "anthropic": [
     [
-     "AI Fluency: Framework & Foundations",
-     "https://anthropic.skilljar.com/",
+     "AI Fluency: Framework and foundations",
+     "https://academy.claude.com/courses/ai-fluency-framework-foundations",
      "Course",
      "Beginner",
      "Work with AI effectively, efficiently, ethically and safely"
     ],
     [
-     "AI Capabilities and Limitations",
-     "https://anthropic.skilljar.com/",
+     "AI capabilities and limitations",
+     "https://academy.claude.com/courses/ai-capabilities-and-limitations",
      "Course",
      "Beginner",
      "A plain introduction to how AI works"
     ],
     [
      "Claude 101",
-     "https://anthropic.skilljar.com/",
+     "https://academy.claude.com/courses/claude-101",
      "Course",
      "Beginner",
      "Claude for everyday work"
@@ -265,21 +265,21 @@
    "anthropic": [
     [
      "Claude 101",
-     "https://anthropic.skilljar.com/",
+     "https://academy.claude.com/courses/claude-101",
      "Course",
      "Beginner",
      "Claude for everyday work and its core features"
     ],
     [
      "Introduction to Claude Cowork",
-     "https://anthropic.skilljar.com/",
+     "https://academy.claude.com/courses/introduction-to-claude-cowork",
      "Course",
      "Beginner",
      "Hand Claude multi-step work on real files and projects"
     ],
     [
      "AI Fluency for your sector",
-     "https://anthropic.skilljar.com/",
+     "https://academy.claude.com/courses",
      "Course",
      "Beginner",
      "Versions for small businesses, nonprofits, educators and creative work"
@@ -394,7 +394,7 @@
     ],
     [
      "API Builder Bootcamp",
-     "https://academy.openai.com/public/resources/api-builder-bootcamp-2026-08-19",
+     "https://academy.openai.com/public/clubs/builders-etkn1/resources/api-builder-bootcamp-2026-08-19",
      "Live/Video",
      "Intermediate",
      "Five sessions from API foundations to production"
@@ -403,17 +403,10 @@
    "anthropic": [
     [
      "Claude Platform 101",
-     "https://anthropic.skilljar.com/",
+     "https://academy.claude.com/courses/claude-platform-101",
      "Course",
      "Beginner",
-     "Building on the Claude Platform"
-    ],
-    [
-     "Building with the Claude API",
-     "https://anthropic.skilljar.com/",
-     "Course",
-     "Intermediate",
-     "The full API course"
+     "From first API call to an agent"
     ],
     [
      "Working with the Messages API",
@@ -464,6 +457,13 @@
     ]
    ],
    "anthropic": [
+    [
+     "Tool use with the Messages API",
+     "https://academy.claude.com/courses/tool-use-with-the-messages-api",
+     "Course",
+     "Intermediate",
+     "Faster, cheaper, more reliable tool calls"
+    ],
     [
      "Writing effective tools for agents",
      "https://www.anthropic.com/engineering/writing-tools-for-agents",
@@ -622,7 +622,7 @@
      "https://developers.openai.com/api/docs/guides/voice-agents",
      "Docs",
      "Intermediate",
-     "Voice-first agents with realtime models"
+     "Voice agents with GPT-Live or the Realtime API"
     ]
    ],
    "anthropic": [
@@ -749,21 +749,21 @@
     "Explain when parallel agents speed things up and when they waste tokens",
     "Design a two-agent system with a clear division of work"
    ],
-   "why": "Splitting work across agents can improve quality and speed, and it can also multiply cost and confusion. Anthropic's research system and OpenAI's orchestration recipes show both sides. The goal is to know which problems actually benefit.",
+   "why": "Splitting work across agents can improve quality and speed, and it can also multiply cost and confusion. Anthropic's research system shows the gains, and its guide on folding subagents back into one loop shows the costs. The goal is to know which problems actually benefit.",
    "openai": [
     [
-     "Orchestration and handoffs recipes",
-     "https://developers.openai.com/resources/cookbooks",
-     "Cookbook",
+     "Design and Build Agentic Systems",
+     "https://academy.openai.com/pages/courses",
+     "Course",
      "Intermediate",
-     "Agent orchestration, handoffs, multi-tool"
+     "Defined roles, controlled tools, safe handoffs · 110 min"
     ],
     [
      "Deep Research API with the Agents SDK",
-     "https://learn.chatgpt.com/cookbook/examples/deep_research_api/introduction_to_deep_research_api_agents",
+     "https://developers.openai.com/cookbook/examples/deep_research_api/introduction_to_deep_research_api_agents",
      "Cookbook",
      "Advanced",
-     "Agentic research workflows"
+     "Agentic research workflows (archived recipe)"
     ]
    ],
    "anthropic": [
@@ -775,11 +775,18 @@
      "Lessons from Claude's Research feature"
     ],
     [
-     "Introduction to Subagents",
-     "https://anthropic.skilljar.com/",
+     "Introduction to subagents",
+     "https://academy.claude.com/courses/introduction-to-subagents",
      "Course",
      "Intermediate",
      "Use subagents to manage context and delegate"
+    ],
+    [
+     "When to fold subagents into your main agent loop",
+     "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+     "Article",
+     "Intermediate",
+     "When one agent loop beats many subagents"
     ]
    ],
    "try": [
@@ -831,11 +838,25 @@
      "Manage limited attention across long tasks"
     ],
     [
+     "The components of agent memory",
+     "https://www.anthropic.com/research/components-of-agent-memory",
+     "Article",
+     "Advanced",
+     "What agents should remember, and how dreaming helps"
+    ],
+    [
      "Memory tool",
      "https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool",
      "Docs",
      "Intermediate",
      "Store and read information across conversations"
+    ],
+    [
+     "Give Claude the right context",
+     "https://academy.claude.com/courses/give-claude-the-right-context",
+     "Course",
+     "Intermediate",
+     "Files, efficient requests and longer tasks"
     ]
    ],
    "try": [
@@ -864,34 +885,34 @@
    "why": "MCP is the shared standard both providers support for connecting models to outside systems. Build an integration once and it works across many AI products. That makes it one of the highest-leverage skills in this course.",
    "openai": [
     [
-     "Apps SDK",
-     "https://developers.openai.com/apps-sdk",
+     "Plugins for ChatGPT and Codex",
+     "https://developers.openai.com/plugins",
      "Docs",
      "Intermediate",
-     "Apps that run inside ChatGPT, built on MCP"
+     "Skills, MCP servers and optional UI"
     ],
     [
-     "MCP Apps in ChatGPT",
-     "https://developers.openai.com/apps-sdk/mcp-apps-in-chatgpt",
+     "Add UI to your MCP server",
+     "https://developers.openai.com/plugins/build/chatgpt-ui",
      "Docs",
      "Advanced",
-     "Build to the open MCP Apps standard first"
+     "MCP Apps standard plus ChatGPT extras"
     ]
    ],
    "anthropic": [
     [
      "Introduction to Model Context Protocol",
-     "https://anthropic.skilljar.com/",
+     "https://academy.claude.com/courses/introduction-to-model-context-protocol",
      "Course",
      "Intermediate",
      "Build MCP servers and clients in Python"
     ],
     [
-     "Model Context Protocol: Advanced Topics",
-     "https://anthropic.skilljar.com/",
+     "Build an MCP server",
+     "https://academy.claude.com/courses/build-an-mcp-server",
      "Course",
-     "Advanced",
-     "Sampling, notifications, transports"
+     "Intermediate",
+     "Build, connect and host a server"
     ],
     [
      "Code execution with MCP",
@@ -906,6 +927,13 @@
      "Docs",
      "Intermediate",
      "The open standard's official site"
+    ],
+    [
+     "MCP 2026-07-28: stateless core",
+     "https://claude.com/resources/articles/bringing-mcp-2026-07-28-to-claude",
+     "Article",
+     "Intermediate",
+     "What the latest spec changes for builders"
     ]
    ],
    "try": [
@@ -918,7 +946,7 @@
     "What should you check before connecting a third-party MCP server?",
     "Which internal system would you expose through MCP first, and why?"
    ],
-   "compare": "MCP provides a common standard for connecting AI applications to tools and data. Anthropic's resources are useful for learning how to create MCP servers and clients, while OpenAI's Apps SDK focuses on integrating applications into ChatGPT. Start with the systems your users already use, then verify client compatibility, authentication, permissions, and security before deploying a shared MCP server."
+   "compare": "MCP provides a common standard for connecting AI applications to tools and data. Anthropic's resources are useful for learning how to create MCP servers and clients, while OpenAI's plugin docs focus on bringing MCP servers into ChatGPT and Codex. Start with the systems your users already use, then verify client compatibility, authentication, permissions, and security before deploying a shared MCP server."
   },
   {
    "slug": "15-skills-and-plugins",
@@ -944,11 +972,11 @@
      "SKILL.md folders that load only when needed"
     ],
     [
-     "Build a Codex plugin",
-     "https://developers.openai.com/codex/plugins/build",
+     "Package your plugin",
+     "https://developers.openai.com/plugins/build/plugins",
      "Docs",
      "Intermediate",
-     "Bundle skills, MCP servers, apps and hooks"
+     "Bundle skills and MCP servers in one plugin"
     ],
     [
      "openai/skills",
@@ -967,8 +995,8 @@
    ],
    "anthropic": [
     [
-     "Introduction to Agent Skills",
-     "https://anthropic.skilljar.com/",
+     "Introduction to agent skills",
+     "https://academy.claude.com/courses/introduction-to-agent-skills",
      "Course",
      "Intermediate",
      "Build, share and troubleshoot Skills"
@@ -1053,14 +1081,14 @@
    "anthropic": [
     [
      "Claude Code 101",
-     "https://anthropic.skilljar.com/",
+     "https://academy.claude.com/courses/claude-code-101",
      "Course",
      "Beginner",
      "Claude Code in daily development"
     ],
     [
-     "Claude Code in Action",
-     "https://anthropic.skilljar.com/",
+     "Claude Code in action",
+     "https://academy.claude.com/courses/claude-code-in-action",
      "Course",
      "Intermediate",
      "Long sessions you can steer and verify"
@@ -1115,8 +1143,8 @@
      "Operate interfaces through screenshots and actions"
     ],
     [
-     "Computer use topic hub",
-     "https://developers.openai.com/topics/cua",
+     "Computer use hub",
+     "https://developers.openai.com/learn/cua",
      "Hub",
      "Advanced",
      "Guides and demos"
@@ -1127,6 +1155,13 @@
      "Article",
      "Intermediate",
      "Finding and fixing attacks on browser agents"
+    ],
+    [
+     "Inside the Codex sandbox",
+     "https://openai.com/index/inside-the-codex-sandbox/",
+     "Article",
+     "Advanced",
+     "How Codex limits files and network on your machine"
     ]
    ],
    "anthropic": [
@@ -1143,6 +1178,20 @@
      "Article",
      "Intermediate",
      "Sandboxing for safer autonomy"
+    ],
+    [
+     "How we contain Claude across products",
+     "https://www.anthropic.com/research/how-we-contain-claude",
+     "Article",
+     "Advanced",
+     "Sandboxes and egress limits in Claude's products"
+    ],
+    [
+     "Containing AI agents with honeytokens",
+     "https://www.anthropic.com/research/honeytokens",
+     "Article",
+     "Advanced",
+     "Decoy secrets that stop sandbox escapes"
     ]
    ],
    "try": [
@@ -1178,11 +1227,25 @@
      "Managed Codex harness with sandbox choices"
     ],
     [
+     "Agents API docs",
+     "https://developers.openai.com/api/docs/guides/agents-api/overview",
+     "Docs",
+     "Intermediate",
+     "Sessions, tools, environments and pricing"
+    ],
+    [
      "openai/symphony",
      "https://github.com/openai/symphony",
      "Repo",
      "Advanced",
      "Run autonomous Codex agents from a Linear board"
+    ],
+    [
+     "Securing persistent agents at OpenAI",
+     "https://developers.openai.com/blog/securing-persistent-agents-like-openclaw-at-openai",
+     "Article",
+     "Advanced",
+     "Sandboxing, auto-review and identity for always-on agents"
     ]
    ],
    "anthropic": [
@@ -1199,6 +1262,13 @@
      "Docs",
      "Intermediate",
      "Your first hosted agent session"
+    ],
+    [
+     "Building always-on agents",
+     "https://claude.com/resources/articles/building-always-on-agents",
+     "Article",
+     "Advanced",
+     "Inbox, timers, memory, permissions and outbox"
     ],
     [
      "Effective harnesses for long-running agents",
@@ -1267,11 +1337,25 @@
      "Rigorous evals for multi-turn agents"
     ],
     [
-     "AI Fluency for Builders",
-     "https://anthropic.skilljar.com/",
+     "Building strong safety evaluations",
+     "https://www.anthropic.com/research/building-strong-safety-evaluations",
+     "Article",
+     "Advanced",
+     "Design, run and report safety evals"
+    ],
+    [
+     "Introduction to evals",
+     "https://academy.claude.com/courses/introduction-to-evals",
      "Course",
      "Intermediate",
-     "From problem to shipped solution"
+     "Build a small eval on your own data"
+    ],
+    [
+     "How six teams evaluate new models",
+     "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+     "Article",
+     "Intermediate",
+     "Four practices for testing a model upgrade"
     ]
    ],
    "try": [
@@ -1424,25 +1508,25 @@
    ],
    "anthropic": [
     [
-     "AI Fluency: Framework & Foundations",
-     "https://anthropic.skilljar.com/",
+     "AI Fluency: Framework and foundations",
+     "https://academy.claude.com/courses/ai-fluency-framework-foundations",
      "Course",
      "Beginner",
      "Collaborate with AI effectively, efficiently, ethically and safely"
     ],
     [
      "Introduction to Claude Cowork",
-     "https://anthropic.skilljar.com/",
+     "https://academy.claude.com/courses/introduction-to-claude-cowork",
      "Course",
      "Beginner",
      "Hand Claude multi-step work on real files"
     ],
     [
-     "Building agents with Skills",
-     "https://claude.com/blog/building-agents-with-skills-equipping-agents-for-specialized-work",
-     "Article",
+     "Building effective human-agent teams",
+     "https://academy.claude.com/courses/building-effective-human-agent-teams",
+     "Course",
      "Beginner",
-     "Package team know-how so agents can reuse it"
+     "Prepare your team to work with agents"
     ]
    ],
    "try": [
@@ -1509,14 +1593,14 @@
    "anthropic": [
     [
      "AI Fluency for your sector",
-     "https://anthropic.skilljar.com/",
+     "https://academy.claude.com/courses",
      "Course",
      "Beginner",
      "Nonprofits, small businesses, educators, creative work"
     ],
     [
      "Introduction to Claude Cowork",
-     "https://anthropic.skilljar.com/",
+     "https://academy.claude.com/courses/introduction-to-claude-cowork",
      "Course",
      "Beginner",
      "Multi-step work on real files"
@@ -1527,6 +1611,13 @@
      "Article",
      "Beginner",
      "What hosted agents mean for teams"
+    ],
+    [
+     "Deploying Claude Enterprise with confidence",
+     "https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence",
+     "Course",
+     "Intermediate",
+     "Five rollout decisions and a plan"
     ]
    ],
    "try": [

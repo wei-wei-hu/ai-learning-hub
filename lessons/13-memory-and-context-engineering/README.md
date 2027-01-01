@@ -4,7 +4,7 @@
 
 > Keep agents on track across long tasks and many sessions.
 
-**Tracks:** Engineering · **Sources:** official OpenAI and Anthropic material, verified November 2026
+**Tracks:** Engineering · **Sources:** official OpenAI and Anthropic material, verified January 2027
 
 ## In this lesson
 
@@ -28,7 +28,9 @@ Long tasks fail when agents lose track of what they already did. Both providers 
 | Resource | Type | Level | What you get |
 |---|---|---|---|
 | [Effective context engineering for AI agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) | Article | Intermediate | Manage limited attention across long tasks |
+| [The components of agent memory](https://www.anthropic.com/research/components-of-agent-memory) | Article | Advanced | What agents should remember, and how dreaming helps |
 | [Memory tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool) | Docs | Intermediate | Store and read information across conversations |
+| [Give Claude the right context](https://academy.claude.com/courses/give-claude-the-right-context) | Course | Intermediate | Files, efficient requests and longer tasks |
 
 ## Try it
 
